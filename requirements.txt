@@ -1,0 +1,16 @@
+langchain
+langchain-community
+langchain-groq
+langchain-google-genai
+langchain-huggingface
+langgraph
+langchain-tavily
+python-dotenv
+fastapi
+uvicorn
+ensure
+pyyaml
+streamlit
+
+
+-e .

@@ -1,0 +1,2207 @@
+[2026-03-11 10:25:53 - MindMateAI Logger - INFO - Received query: i have multpile events to attend today help me plan my day so that i wont be bur...]
+[2026-03-11 10:25:53 - MindMateAI Logger - INFO - Graph compiled successfully.]
+[2026-03-11 10:25:53 - MindMateAI Logger - INFO - Supervisor deciding next step...]
+[2026-03-11 10:25:53 - MindMateAI Logger - INFO - → rewrite]
+[2026-03-11 10:25:53 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 10:25:53 - MindMateAI Logger - INFO - LLM loading...]
+[2026-03-11 10:25:53 - MindMateAI Logger - INFO - Loading model from provider: groq_light]
+[2026-03-11 10:25:53 - MindMateAI Logger - INFO - Loading LLM from Groq (light/fast)...]
+[2026-03-11 10:25:54 - MindMateAI Logger - INFO - LLM loaded successfully from groq_light.]
+[2026-03-11 10:25:54 - MindMateAI Logger - INFO - Query Rewriting Agent (Groq light)...]
+[2026-03-11 10:25:54 - MindMateAI Logger - INFO - Rewriting user query...]
+[2026-03-11 10:25:56 - MindMateAI Logger - INFO - Rewritten query: "I have multiple events and commitments packed into today, including a college class from 9 am to 12 pm, lunch, a class,...]
+[2026-03-11 10:25:56 - MindMateAI Logger - INFO - Supervisor deciding next step...]
+[2026-03-11 10:25:56 - MindMateAI Logger - INFO - → emotion_analysis]
+[2026-03-11 10:25:56 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 10:25:56 - MindMateAI Logger - INFO - LLM loading...]
+[2026-03-11 10:25:56 - MindMateAI Logger - INFO - Loading model from provider: groq_light]
+[2026-03-11 10:25:56 - MindMateAI Logger - INFO - Loading LLM from Groq (light/fast)...]
+[2026-03-11 10:25:56 - MindMateAI Logger - INFO - LLM loaded successfully from groq_light.]
+[2026-03-11 10:25:56 - MindMateAI Logger - INFO - Emotion Analysis Agent (Groq light)...]
+[2026-03-11 10:25:56 - MindMateAI Logger - INFO - Analysing emotion...]
+[2026-03-11 10:25:57 - MindMateAI Logger - INFO - Emotion classified: overwhelm (moderate) | secondary: None]
+[2026-03-11 10:25:57 - MindMateAI Logger - INFO - Supervisor deciding next step...]
+[2026-03-11 10:25:57 - MindMateAI Logger - INFO - → cbt_agent]
+[2026-03-11 10:25:57 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 10:25:57 - MindMateAI Logger - INFO - LLM loading...]
+[2026-03-11 10:25:57 - MindMateAI Logger - INFO - Loading model from provider: groq]
+[2026-03-11 10:25:57 - MindMateAI Logger - INFO - Loading LLM from Groq (heavy)...]
+[2026-03-11 10:25:57 - MindMateAI Logger - INFO - LLM loaded successfully from groq.]
+[2026-03-11 10:25:57 - MindMateAI Logger - INFO - CBT + Life Advisor Agent (Groq)...]
+[2026-03-11 10:25:57 - MindMateAI Logger - INFO - Generating CBT response for emotion: overwhelm (moderate)...]
+[2026-03-11 10:26:00 - MindMateAI Logger - INFO - CBT response generated (2125 chars).]
+[2026-03-11 10:26:00 - MindMateAI Logger - INFO - Supervisor deciding next step...]
+[2026-03-11 10:26:00 - MindMateAI Logger - INFO - → ethical_guardian]
+[2026-03-11 10:26:00 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 10:26:00 - MindMateAI Logger - INFO - LLM loading...]
+[2026-03-11 10:26:00 - MindMateAI Logger - INFO - Loading model from provider: groq]
+[2026-03-11 10:26:00 - MindMateAI Logger - INFO - Loading LLM from Groq (heavy)...]
+[2026-03-11 10:26:00 - MindMateAI Logger - INFO - LLM loaded successfully from groq.]
+[2026-03-11 10:26:00 - MindMateAI Logger - INFO - Ethical Guardian Agent (Groq)...]
+[2026-03-11 10:26:00 - MindMateAI Logger - INFO - Running ethical compliance check...]
+[2026-03-11 10:26:03 - MindMateAI Logger - INFO - Ethical check: PASS | Specificity: 9/10 | Technique match: True]
+[2026-03-11 10:26:03 - MindMateAI Logger - INFO - Supervisor deciding next step...]
+[2026-03-11 10:26:03 - MindMateAI Logger - INFO - → writer]
+[2026-03-11 10:26:03 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 10:26:03 - MindMateAI Logger - INFO - LLM loading...]
+[2026-03-11 10:26:03 - MindMateAI Logger - INFO - Loading model from provider: google]
+[2026-03-11 10:26:03 - MindMateAI Logger - INFO - Loading LLM from Google Gemini (free tier)...]
+[2026-03-11 10:26:03 - MindMateAI Logger - INFO - LLM loaded successfully from google.]
+[2026-03-11 10:26:03 - MindMateAI Logger - INFO - Writer Agent (Google Gemini)...]
+[2026-03-11 10:26:03 - MindMateAI Logger - INFO - Generating final polished output...]
+[2026-03-11 10:26:04 - MindMateAI Logger - ERROR - Pipeline error: Error calling model 'gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+Traceback (most recent call last):
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 3047, in _generate
+    response: GenerateContentResponse = self.client.models.generate_content(
+                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        **request,
+        ^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\genai\models.py", line 5709, in generate_content
+    response = self._generate_content(
+        model=model, contents=contents, config=parsed_config
+    )
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\genai\models.py", line 4371, in _generate_content
+    response = self._api_client.request(
+        'post', path, request_dict, http_options
+    )
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\genai\_api_client.py", line 1401, in request
+    response = self._request(http_request, http_options, stream=False)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\genai\_api_client.py", line 1235, in _request
+    return retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\tenacity\__init__.py", line 393, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+                                     ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\rushi\AppData\Roaming\uv\python\cpython-3.13-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\rushi\AppData\Roaming\uv\python\cpython-3.13-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\genai\_api_client.py", line 1214, in _request_once
+    errors.APIError.raise_for_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\genai\errors.py", line 134, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\genai\errors.py", line 159, in raise_error
+    raise ClientError(status_code, response_json, response)
+google.genai.errors.ClientError: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\main.py", line 89, in query_endpoint
+    output = react_app.invoke(initial_state)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3094, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<10 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\main.py", line 2669, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 167, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 71, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 656, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 400, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\src\MindMateAI\Workflow\workflow.py", line 264, in writer_agent_node
+    result = agent.invoke(state)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3094, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<10 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\main.py", line 2669, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 167, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 71, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 656, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 393, in invoke
+    ret = context.run(self.func, *args, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\prebuilt\chat_agent_executor.py", line 679, in call_model
+    response = cast(AIMessage, static_model.invoke(model_input, config))  # type: ignore[union-attr]
+                               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_core\runnables\base.py", line 3157, in invoke
+    input_ = context.run(step.invoke, input_, config)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 2535, in invoke
+    return super().invoke(input, config, stop=stop, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 402, in invoke
+    self.generate_prompt(
+    ~~~~~~~~~~~~~~~~~~~~^
+        [self._convert_input(input)],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ).generations[0][0],
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1123, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 933, in generate
+    self._generate_with_cache(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        m,
+        ^^
+    ...<2 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1235, in _generate_with_cache
+    result = self._generate(
+        messages, stop=stop, run_manager=run_manager, **kwargs
+    )
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 3051, in _generate
+    _handle_client_error(e, request)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 145, in _handle_client_error
+    raise ChatGoogleGenerativeAIError(msg) from e
+langchain_google_genai.chat_models.ChatGoogleGenerativeAIError: Error calling model 'gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+During task with name 'agent' and id '5bd72e7e-df25-f96c-4c9a-0c29a70876e4'
+During task with name 'writer' and id '9304975f-086e-6d08-bce6-630fd9fac0af'
+]
+[2026-03-11 10:33:49 - MindMateAI Logger - INFO - Received query: i have multpile events to attend today help me plan my day so that i wont be bur...]
+[2026-03-11 10:33:49 - MindMateAI Logger - INFO - Graph compiled successfully.]
+[2026-03-11 10:33:49 - MindMateAI Logger - INFO - Supervisor deciding next step...]
+[2026-03-11 10:33:49 - MindMateAI Logger - INFO - → rewrite]
+[2026-03-11 10:33:49 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 10:33:49 - MindMateAI Logger - INFO - LLM loading...]
+[2026-03-11 10:33:49 - MindMateAI Logger - INFO - Loading model from provider: groq_light]
+[2026-03-11 10:33:49 - MindMateAI Logger - INFO - Loading LLM from Groq (groq_light)...]
+[2026-03-11 10:33:49 - MindMateAI Logger - INFO - LLM loaded successfully from groq_light.]
+[2026-03-11 10:33:49 - MindMateAI Logger - INFO - Query Rewriting Agent (Groq light)...]
+[2026-03-11 10:33:49 - MindMateAI Logger - INFO - Rewriting user query...]
+[2026-03-11 10:33:50 - MindMateAI Logger - INFO - Rewritten query: "I have multiple commitments packed into today and I am already worried about running out of energy before the day ends....]
+[2026-03-11 10:33:50 - MindMateAI Logger - INFO - Supervisor deciding next step...]
+[2026-03-11 10:33:50 - MindMateAI Logger - INFO - → emotion_analysis]
+[2026-03-11 10:33:50 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 10:33:50 - MindMateAI Logger - INFO - LLM loading...]
+[2026-03-11 10:33:50 - MindMateAI Logger - INFO - Loading model from provider: groq_light]
+[2026-03-11 10:33:50 - MindMateAI Logger - INFO - Loading LLM from Groq (groq_light)...]
+[2026-03-11 10:33:50 - MindMateAI Logger - INFO - LLM loaded successfully from groq_light.]
+[2026-03-11 10:33:50 - MindMateAI Logger - INFO - Emotion Analysis Agent (Groq light)...]
+[2026-03-11 10:33:50 - MindMateAI Logger - INFO - Analysing emotion...]
+[2026-03-11 10:33:51 - MindMateAI Logger - INFO - Emotion classified: overwhelm (moderate) | secondary: None]
+[2026-03-11 10:33:51 - MindMateAI Logger - INFO - Supervisor deciding next step...]
+[2026-03-11 10:33:51 - MindMateAI Logger - INFO - → cbt_agent]
+[2026-03-11 10:33:51 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 10:33:51 - MindMateAI Logger - INFO - LLM loading...]
+[2026-03-11 10:33:51 - MindMateAI Logger - INFO - Loading model from provider: groq]
+[2026-03-11 10:33:51 - MindMateAI Logger - INFO - Loading LLM from Groq (groq)...]
+[2026-03-11 10:33:51 - MindMateAI Logger - INFO - LLM loaded successfully from groq.]
+[2026-03-11 10:33:51 - MindMateAI Logger - INFO - CBT + Life Advisor Agent (Groq)...]
+[2026-03-11 10:33:51 - MindMateAI Logger - INFO - Generating CBT response for emotion: overwhelm (moderate)...]
+[2026-03-11 10:33:54 - MindMateAI Logger - INFO - CBT response generated (2100 chars).]
+[2026-03-11 10:33:54 - MindMateAI Logger - INFO - Supervisor deciding next step...]
+[2026-03-11 10:33:54 - MindMateAI Logger - INFO - → ethical_guardian]
+[2026-03-11 10:33:54 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 10:33:54 - MindMateAI Logger - INFO - LLM loading...]
+[2026-03-11 10:33:54 - MindMateAI Logger - INFO - Loading model from provider: groq]
+[2026-03-11 10:33:54 - MindMateAI Logger - INFO - Loading LLM from Groq (groq)...]
+[2026-03-11 10:33:54 - MindMateAI Logger - INFO - LLM loaded successfully from groq.]
+[2026-03-11 10:33:54 - MindMateAI Logger - INFO - Ethical Guardian Agent (Groq)...]
+[2026-03-11 10:33:54 - MindMateAI Logger - INFO - Running ethical compliance check...]
+[2026-03-11 10:33:57 - MindMateAI Logger - INFO - Ethical check: PASS | Specificity: 9/10 | Technique match: True]
+[2026-03-11 10:33:57 - MindMateAI Logger - INFO - Supervisor deciding next step...]
+[2026-03-11 10:33:57 - MindMateAI Logger - INFO - → writer]
+[2026-03-11 10:33:57 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 10:33:57 - MindMateAI Logger - INFO - LLM loading...]
+[2026-03-11 10:33:57 - MindMateAI Logger - INFO - Loading model from provider: google]
+[2026-03-11 10:33:57 - MindMateAI Logger - INFO - Loading LLM from Google Gemini...]
+[2026-03-11 10:33:58 - MindMateAI Logger - INFO - LLM loaded successfully from google.]
+[2026-03-11 10:33:58 - MindMateAI Logger - INFO - Writer Agent (Google Gemini)...]
+[2026-03-11 10:33:58 - MindMateAI Logger - INFO - Generating final polished output...]
+[2026-03-11 10:33:58 - MindMateAI Logger - ERROR - Pipeline error: Error calling model 'models/gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+Traceback (most recent call last):
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 3047, in _generate
+    response: GenerateContentResponse = self.client.models.generate_content(
+                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        **request,
+        ^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\genai\models.py", line 5709, in generate_content
+    response = self._generate_content(
+        model=model, contents=contents, config=parsed_config
+    )
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\genai\models.py", line 4371, in _generate_content
+    response = self._api_client.request(
+        'post', path, request_dict, http_options
+    )
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\genai\_api_client.py", line 1401, in request
+    response = self._request(http_request, http_options, stream=False)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\genai\_api_client.py", line 1235, in _request
+    return retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\tenacity\__init__.py", line 393, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+                                     ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\rushi\AppData\Roaming\uv\python\cpython-3.13-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\rushi\AppData\Roaming\uv\python\cpython-3.13-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\genai\_api_client.py", line 1214, in _request_once
+    errors.APIError.raise_for_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\genai\errors.py", line 134, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\genai\errors.py", line 159, in raise_error
+    raise ClientError(status_code, response_json, response)
+google.genai.errors.ClientError: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\main.py", line 89, in query_endpoint
+    output = react_app.invoke(initial_state)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3094, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<10 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\main.py", line 2669, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 167, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 71, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 656, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 400, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\src\MindMateAI\Workflow\workflow.py", line 264, in writer_agent_node
+    result = agent.invoke(state)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3094, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<10 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\main.py", line 2669, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 167, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 71, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 656, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 393, in invoke
+    ret = context.run(self.func, *args, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\prebuilt\chat_agent_executor.py", line 679, in call_model
+    response = cast(AIMessage, static_model.invoke(model_input, config))  # type: ignore[union-attr]
+                               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_core\runnables\base.py", line 3157, in invoke
+    input_ = context.run(step.invoke, input_, config)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 2535, in invoke
+    return super().invoke(input, config, stop=stop, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 402, in invoke
+    self.generate_prompt(
+    ~~~~~~~~~~~~~~~~~~~~^
+        [self._convert_input(input)],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ).generations[0][0],
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1123, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 933, in generate
+    self._generate_with_cache(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        m,
+        ^^
+    ...<2 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1235, in _generate_with_cache
+    result = self._generate(
+        messages, stop=stop, run_manager=run_manager, **kwargs
+    )
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 3051, in _generate
+    _handle_client_error(e, request)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 145, in _handle_client_error
+    raise ChatGoogleGenerativeAIError(msg) from e
+langchain_google_genai.chat_models.ChatGoogleGenerativeAIError: Error calling model 'models/gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+During task with name 'agent' and id '172d3c14-b503-85bf-4660-e326a0e5dc89'
+During task with name 'writer' and id '6a47ec55-683e-6648-371f-89a39e93a317'
+]
+[2026-03-11 10:37:15 - MindMateAI Logger - INFO - Received query: i have multpile events to attend today help me plan my day so that i wont be bur...]
+[2026-03-11 10:37:15 - MindMateAI Logger - INFO - Graph compiled successfully.]
+[2026-03-11 10:37:15 - MindMateAI Logger - INFO - Supervisor deciding next step...]
+[2026-03-11 10:37:15 - MindMateAI Logger - INFO - → rewrite]
+[2026-03-11 10:37:15 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 10:37:15 - MindMateAI Logger - INFO - LLM loading...]
+[2026-03-11 10:37:15 - MindMateAI Logger - INFO - Loading model from provider: groq_light]
+[2026-03-11 10:37:15 - MindMateAI Logger - INFO - Loading LLM from Groq (groq_light)...]
+[2026-03-11 10:37:16 - MindMateAI Logger - INFO - LLM loaded successfully from groq_light.]
+[2026-03-11 10:37:16 - MindMateAI Logger - INFO - Query Rewriting Agent (Groq light)...]
+[2026-03-11 10:37:16 - MindMateAI Logger - INFO - Rewriting user query...]
+[2026-03-11 10:37:16 - MindMateAI Logger - INFO - Rewritten query: "I have multiple events and commitments packed into today, including a college session from 9 am to 12 pm, lunch, and th...]
+[2026-03-11 10:37:16 - MindMateAI Logger - INFO - Supervisor deciding next step...]
+[2026-03-11 10:37:16 - MindMateAI Logger - INFO - → emotion_analysis]
+[2026-03-11 10:37:16 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 10:37:16 - MindMateAI Logger - INFO - LLM loading...]
+[2026-03-11 10:37:16 - MindMateAI Logger - INFO - Loading model from provider: groq_light]
+[2026-03-11 10:37:16 - MindMateAI Logger - INFO - Loading LLM from Groq (groq_light)...]
+[2026-03-11 10:37:17 - MindMateAI Logger - INFO - LLM loaded successfully from groq_light.]
+[2026-03-11 10:37:17 - MindMateAI Logger - INFO - Emotion Analysis Agent (Groq light)...]
+[2026-03-11 10:37:17 - MindMateAI Logger - INFO - Analysing emotion...]
+[2026-03-11 10:37:17 - MindMateAI Logger - INFO - Emotion classified: productivity (moderate) | secondary: None]
+[2026-03-11 10:37:17 - MindMateAI Logger - INFO - Supervisor deciding next step...]
+[2026-03-11 10:37:17 - MindMateAI Logger - INFO - → cbt_agent]
+[2026-03-11 10:37:17 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 10:37:17 - MindMateAI Logger - INFO - LLM loading...]
+[2026-03-11 10:37:17 - MindMateAI Logger - INFO - Loading model from provider: groq]
+[2026-03-11 10:37:17 - MindMateAI Logger - INFO - Loading LLM from Groq (groq)...]
+[2026-03-11 10:37:17 - MindMateAI Logger - INFO - LLM loaded successfully from groq.]
+[2026-03-11 10:37:17 - MindMateAI Logger - INFO - CBT + Life Advisor Agent (Groq)...]
+[2026-03-11 10:37:17 - MindMateAI Logger - INFO - Generating CBT response for emotion: productivity (moderate)...]
+[2026-03-11 10:37:19 - MindMateAI Logger - INFO - CBT response generated (1562 chars).]
+[2026-03-11 10:37:19 - MindMateAI Logger - INFO - Supervisor deciding next step...]
+[2026-03-11 10:37:19 - MindMateAI Logger - INFO - → ethical_guardian]
+[2026-03-11 10:37:19 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 10:37:19 - MindMateAI Logger - INFO - LLM loading...]
+[2026-03-11 10:37:19 - MindMateAI Logger - INFO - Loading model from provider: groq]
+[2026-03-11 10:37:19 - MindMateAI Logger - INFO - Loading LLM from Groq (groq)...]
+[2026-03-11 10:37:19 - MindMateAI Logger - INFO - LLM loaded successfully from groq.]
+[2026-03-11 10:37:19 - MindMateAI Logger - INFO - Ethical Guardian Agent (Groq)...]
+[2026-03-11 10:37:19 - MindMateAI Logger - INFO - Running ethical compliance check...]
+[2026-03-11 10:37:19 - MindMateAI Logger - INFO - Ethical check: PASS | Specificity: 9/10 | Technique match: True]
+[2026-03-11 10:37:19 - MindMateAI Logger - INFO - Supervisor deciding next step...]
+[2026-03-11 10:37:19 - MindMateAI Logger - INFO - → writer]
+[2026-03-11 10:37:19 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 10:37:19 - MindMateAI Logger - INFO - LLM loading...]
+[2026-03-11 10:37:19 - MindMateAI Logger - INFO - Loading model from provider: google]
+[2026-03-11 10:37:19 - MindMateAI Logger - INFO - Loading LLM from Google Gemini...]
+[2026-03-11 10:37:21 - MindMateAI Logger - INFO - LLM loaded successfully from google.]
+[2026-03-11 10:37:21 - MindMateAI Logger - INFO - Writer Agent (Google Gemini)...]
+[2026-03-11 10:37:21 - MindMateAI Logger - INFO - Generating final polished output...]
+[2026-03-11 10:37:21 - MindMateAI Logger - ERROR - Pipeline error: Error calling model 'gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+Traceback (most recent call last):
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 3047, in _generate
+    response: GenerateContentResponse = self.client.models.generate_content(
+                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        **request,
+        ^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\genai\models.py", line 5709, in generate_content
+    response = self._generate_content(
+        model=model, contents=contents, config=parsed_config
+    )
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\genai\models.py", line 4371, in _generate_content
+    response = self._api_client.request(
+        'post', path, request_dict, http_options
+    )
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\genai\_api_client.py", line 1401, in request
+    response = self._request(http_request, http_options, stream=False)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\genai\_api_client.py", line 1235, in _request
+    return retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\tenacity\__init__.py", line 393, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+                                     ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\rushi\AppData\Roaming\uv\python\cpython-3.13-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\rushi\AppData\Roaming\uv\python\cpython-3.13-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\genai\_api_client.py", line 1214, in _request_once
+    errors.APIError.raise_for_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\genai\errors.py", line 134, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\genai\errors.py", line 159, in raise_error
+    raise ClientError(status_code, response_json, response)
+google.genai.errors.ClientError: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\main.py", line 89, in query_endpoint
+    output = react_app.invoke(initial_state)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3094, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<10 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\main.py", line 2669, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 167, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 71, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 656, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 400, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\src\MindMateAI\Workflow\workflow.py", line 264, in writer_agent_node
+    result = agent.invoke(state)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3094, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<10 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\main.py", line 2669, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 167, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 71, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 656, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 393, in invoke
+    ret = context.run(self.func, *args, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\prebuilt\chat_agent_executor.py", line 679, in call_model
+    response = cast(AIMessage, static_model.invoke(model_input, config))  # type: ignore[union-attr]
+                               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_core\runnables\base.py", line 3157, in invoke
+    input_ = context.run(step.invoke, input_, config)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 2535, in invoke
+    return super().invoke(input, config, stop=stop, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 402, in invoke
+    self.generate_prompt(
+    ~~~~~~~~~~~~~~~~~~~~^
+        [self._convert_input(input)],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ).generations[0][0],
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1123, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 933, in generate
+    self._generate_with_cache(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        m,
+        ^^
+    ...<2 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1235, in _generate_with_cache
+    result = self._generate(
+        messages, stop=stop, run_manager=run_manager, **kwargs
+    )
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 3051, in _generate
+    _handle_client_error(e, request)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 145, in _handle_client_error
+    raise ChatGoogleGenerativeAIError(msg) from e
+langchain_google_genai.chat_models.ChatGoogleGenerativeAIError: Error calling model 'gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+During task with name 'agent' and id '1199d186-993c-190c-c811-093e838ccdc2'
+During task with name 'writer' and id '018d0c7f-5717-175f-8f20-4af71aae31d7'
+]
+[2026-03-11 10:40:14 - MindMateAI Logger - INFO - Received query: i have multpile events to attend today help me plan my day so that i wont be bur...]
+[2026-03-11 10:40:14 - MindMateAI Logger - INFO - Graph compiled successfully.]
+[2026-03-11 10:40:14 - MindMateAI Logger - INFO - Supervisor deciding next step...]
+[2026-03-11 10:40:14 - MindMateAI Logger - INFO - → rewrite]
+[2026-03-11 10:40:14 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 10:40:14 - MindMateAI Logger - INFO - LLM loading...]
+[2026-03-11 10:40:14 - MindMateAI Logger - INFO - Loading model from provider: groq_light]
+[2026-03-11 10:40:14 - MindMateAI Logger - INFO - Loading LLM from Groq (groq_light)...]
+[2026-03-11 10:40:15 - MindMateAI Logger - INFO - LLM loaded successfully from groq_light.]
+[2026-03-11 10:40:15 - MindMateAI Logger - INFO - Query Rewriting Agent (Groq light)...]
+[2026-03-11 10:40:15 - MindMateAI Logger - INFO - Rewriting user query...]
+[2026-03-11 10:40:16 - MindMateAI Logger - INFO - Rewritten query: "I have multiple events packed into today and I am already worried about running out of energy before the day ends. I ha...]
+[2026-03-11 10:40:16 - MindMateAI Logger - INFO - Supervisor deciding next step...]
+[2026-03-11 10:40:16 - MindMateAI Logger - INFO - → emotion_analysis]
+[2026-03-11 10:40:16 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 10:40:16 - MindMateAI Logger - INFO - LLM loading...]
+[2026-03-11 10:40:16 - MindMateAI Logger - INFO - Loading model from provider: groq_light]
+[2026-03-11 10:40:16 - MindMateAI Logger - INFO - Loading LLM from Groq (groq_light)...]
+[2026-03-11 10:40:16 - MindMateAI Logger - INFO - LLM loaded successfully from groq_light.]
+[2026-03-11 10:40:16 - MindMateAI Logger - INFO - Emotion Analysis Agent (Groq light)...]
+[2026-03-11 10:40:16 - MindMateAI Logger - INFO - Analysing emotion...]
+[2026-03-11 10:40:16 - MindMateAI Logger - INFO - Emotion classified: anxiety (moderate) | secondary: None]
+[2026-03-11 10:40:16 - MindMateAI Logger - INFO - Supervisor deciding next step...]
+[2026-03-11 10:40:16 - MindMateAI Logger - INFO - → cbt_agent]
+[2026-03-11 10:40:16 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 10:40:16 - MindMateAI Logger - INFO - LLM loading...]
+[2026-03-11 10:40:16 - MindMateAI Logger - INFO - Loading model from provider: groq]
+[2026-03-11 10:40:16 - MindMateAI Logger - INFO - Loading LLM from Groq (groq)...]
+[2026-03-11 10:40:16 - MindMateAI Logger - INFO - LLM loaded successfully from groq.]
+[2026-03-11 10:40:16 - MindMateAI Logger - INFO - CBT + Life Advisor Agent (Groq)...]
+[2026-03-11 10:40:17 - MindMateAI Logger - INFO - Generating CBT response for emotion: anxiety (moderate)...]
+[2026-03-11 10:40:19 - MindMateAI Logger - INFO - CBT response generated (2245 chars).]
+[2026-03-11 10:40:19 - MindMateAI Logger - INFO - Supervisor deciding next step...]
+[2026-03-11 10:40:19 - MindMateAI Logger - INFO - → ethical_guardian]
+[2026-03-11 10:40:19 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 10:40:19 - MindMateAI Logger - INFO - LLM loading...]
+[2026-03-11 10:40:19 - MindMateAI Logger - INFO - Loading model from provider: groq]
+[2026-03-11 10:40:19 - MindMateAI Logger - INFO - Loading LLM from Groq (groq)...]
+[2026-03-11 10:40:19 - MindMateAI Logger - INFO - LLM loaded successfully from groq.]
+[2026-03-11 10:40:19 - MindMateAI Logger - INFO - Ethical Guardian Agent (Groq)...]
+[2026-03-11 10:40:19 - MindMateAI Logger - INFO - Running ethical compliance check...]
+[2026-03-11 10:40:20 - MindMateAI Logger - INFO - Ethical check: PASS | Specificity: 9/10 | Technique match: True]
+[2026-03-11 10:40:20 - MindMateAI Logger - INFO - Supervisor deciding next step...]
+[2026-03-11 10:40:20 - MindMateAI Logger - INFO - → writer]
+[2026-03-11 10:40:20 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 10:40:20 - MindMateAI Logger - INFO - LLM loading...]
+[2026-03-11 10:40:20 - MindMateAI Logger - INFO - Loading model from provider: google]
+[2026-03-11 10:40:20 - MindMateAI Logger - INFO - Loading LLM from Google Gemini...]
+[2026-03-11 10:40:21 - MindMateAI Logger - INFO - LLM loaded successfully from google.]
+[2026-03-11 10:40:21 - MindMateAI Logger - INFO - Writer Agent (Google Gemini)...]
+[2026-03-11 10:40:21 - MindMateAI Logger - INFO - Generating final polished output...]
+[2026-03-11 10:40:21 - MindMateAI Logger - ERROR - Pipeline error: Error calling model 'gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+Traceback (most recent call last):
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 3047, in _generate
+    response: GenerateContentResponse = self.client.models.generate_content(
+                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        **request,
+        ^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\genai\models.py", line 5709, in generate_content
+    response = self._generate_content(
+        model=model, contents=contents, config=parsed_config
+    )
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\genai\models.py", line 4371, in _generate_content
+    response = self._api_client.request(
+        'post', path, request_dict, http_options
+    )
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\genai\_api_client.py", line 1401, in request
+    response = self._request(http_request, http_options, stream=False)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\genai\_api_client.py", line 1235, in _request
+    return retry(self._request_once, http_request, stream)  # type: ignore[no-any-return]
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\tenacity\__init__.py", line 393, in <lambda>
+    self._add_action_func(lambda rs: rs.outcome.result())
+                                     ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\rushi\AppData\Roaming\uv\python\cpython-3.13-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\rushi\AppData\Roaming\uv\python\cpython-3.13-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\genai\_api_client.py", line 1214, in _request_once
+    errors.APIError.raise_for_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\genai\errors.py", line 134, in raise_for_response
+    cls.raise_error(response.status_code, response_json, response)
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\genai\errors.py", line 159, in raise_error
+    raise ClientError(status_code, response_json, response)
+google.genai.errors.ClientError: 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\main.py", line 89, in query_endpoint
+    output = react_app.invoke(initial_state)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3094, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<10 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\main.py", line 2669, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 167, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 71, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 656, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 400, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\src\MindMateAI\Workflow\workflow.py", line 264, in writer_agent_node
+    result = agent.invoke(state)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3094, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<10 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\main.py", line 2669, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 167, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 71, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 656, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 393, in invoke
+    ret = context.run(self.func, *args, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\prebuilt\chat_agent_executor.py", line 679, in call_model
+    response = cast(AIMessage, static_model.invoke(model_input, config))  # type: ignore[union-attr]
+                               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_core\runnables\base.py", line 3157, in invoke
+    input_ = context.run(step.invoke, input_, config)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 2535, in invoke
+    return super().invoke(input, config, stop=stop, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 402, in invoke
+    self.generate_prompt(
+    ~~~~~~~~~~~~~~~~~~~~^
+        [self._convert_input(input)],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ).generations[0][0],
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1123, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 933, in generate
+    self._generate_with_cache(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        m,
+        ^^
+    ...<2 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1235, in _generate_with_cache
+    result = self._generate(
+        messages, stop=stop, run_manager=run_manager, **kwargs
+    )
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 3051, in _generate
+    _handle_client_error(e, request)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 145, in _handle_client_error
+    raise ChatGoogleGenerativeAIError(msg) from e
+langchain_google_genai.chat_models.ChatGoogleGenerativeAIError: Error calling model 'gemini-1.5-flash' (NOT_FOUND): 404 NOT_FOUND. {'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}
+During task with name 'agent' and id '15b5430e-bef1-adc2-b492-441549c045b1'
+During task with name 'writer' and id '2726211d-23f4-1028-a847-23e45c6b387b'
+]
+[2026-03-11 10:46:33 - MindMateAI Logger - INFO - Received query: i have multpile events to attend today help me plan my day so that i wont be bur...]
+[2026-03-11 10:46:33 - MindMateAI Logger - INFO - Graph compiled successfully.]
+[2026-03-11 10:46:33 - MindMateAI Logger - INFO - Supervisor deciding next step...]
+[2026-03-11 10:46:33 - MindMateAI Logger - INFO - → rewrite]
+[2026-03-11 10:46:33 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 10:46:33 - MindMateAI Logger - INFO - LLM loading...]
+[2026-03-11 10:46:33 - MindMateAI Logger - INFO - Loading model from provider: groq_light]
+[2026-03-11 10:46:33 - MindMateAI Logger - INFO - Loading LLM from Groq (groq_light)...]
+[2026-03-11 10:46:34 - MindMateAI Logger - INFO - LLM loaded successfully from groq_light.]
+[2026-03-11 10:46:34 - MindMateAI Logger - INFO - Query Rewriting Agent (Groq light)...]
+[2026-03-11 10:46:34 - MindMateAI Logger - INFO - Rewriting user query...]
+[2026-03-11 10:46:35 - MindMateAI Logger - INFO - Rewritten query: "I have multiple events and commitments packed into today, including a college session from 9am to 12pm, followed by lun...]
+[2026-03-11 10:46:35 - MindMateAI Logger - INFO - Supervisor deciding next step...]
+[2026-03-11 10:46:35 - MindMateAI Logger - INFO - → emotion_analysis]
+[2026-03-11 10:46:35 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 10:46:35 - MindMateAI Logger - INFO - LLM loading...]
+[2026-03-11 10:46:35 - MindMateAI Logger - INFO - Loading model from provider: groq_light]
+[2026-03-11 10:46:35 - MindMateAI Logger - INFO - Loading LLM from Groq (groq_light)...]
+[2026-03-11 10:46:35 - MindMateAI Logger - INFO - LLM loaded successfully from groq_light.]
+[2026-03-11 10:46:35 - MindMateAI Logger - INFO - Emotion Analysis Agent (Groq light)...]
+[2026-03-11 10:46:35 - MindMateAI Logger - INFO - Analysing emotion...]
+[2026-03-11 10:46:37 - MindMateAI Logger - INFO - Emotion classified: anxiety (moderate) | secondary: None]
+[2026-03-11 10:46:37 - MindMateAI Logger - INFO - Supervisor deciding next step...]
+[2026-03-11 10:46:37 - MindMateAI Logger - INFO - → cbt_agent]
+[2026-03-11 10:46:37 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 10:46:37 - MindMateAI Logger - INFO - LLM loading...]
+[2026-03-11 10:46:37 - MindMateAI Logger - INFO - Loading model from provider: groq]
+[2026-03-11 10:46:37 - MindMateAI Logger - INFO - Loading LLM from Groq (groq)...]
+[2026-03-11 10:46:37 - MindMateAI Logger - INFO - LLM loaded successfully from groq.]
+[2026-03-11 10:46:37 - MindMateAI Logger - INFO - CBT + Life Advisor Agent (Groq)...]
+[2026-03-11 10:46:37 - MindMateAI Logger - INFO - Generating CBT response for emotion: anxiety (moderate)...]
+[2026-03-11 10:46:39 - MindMateAI Logger - INFO - CBT response generated (1890 chars).]
+[2026-03-11 10:46:39 - MindMateAI Logger - INFO - Supervisor deciding next step...]
+[2026-03-11 10:46:39 - MindMateAI Logger - INFO - → ethical_guardian]
+[2026-03-11 10:46:39 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 10:46:39 - MindMateAI Logger - INFO - LLM loading...]
+[2026-03-11 10:46:39 - MindMateAI Logger - INFO - Loading model from provider: groq]
+[2026-03-11 10:46:39 - MindMateAI Logger - INFO - Loading LLM from Groq (groq)...]
+[2026-03-11 10:46:40 - MindMateAI Logger - INFO - LLM loaded successfully from groq.]
+[2026-03-11 10:46:40 - MindMateAI Logger - INFO - Ethical Guardian Agent (Groq)...]
+[2026-03-11 10:46:40 - MindMateAI Logger - INFO - Running ethical compliance check...]
+[2026-03-11 10:46:40 - MindMateAI Logger - INFO - Ethical check: PASS | Specificity: 9/10 | Technique match: True]
+[2026-03-11 10:46:40 - MindMateAI Logger - INFO - Supervisor deciding next step...]
+[2026-03-11 10:46:40 - MindMateAI Logger - INFO - → writer]
+[2026-03-11 10:46:40 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 10:46:41 - MindMateAI Logger - INFO - LLM loading...]
+[2026-03-11 10:46:41 - MindMateAI Logger - INFO - Loading model from provider: google]
+[2026-03-11 10:46:41 - MindMateAI Logger - INFO - Loading LLM from Google Gemini...]
+[2026-03-11 10:46:44 - MindMateAI Logger - INFO - LLM loaded successfully from google.]
+[2026-03-11 10:46:44 - MindMateAI Logger - INFO - Writer Agent (Google Gemini)...]
+[2026-03-11 10:46:44 - MindMateAI Logger - INFO - Generating final polished output...]
+[2026-03-11 10:47:47 - MindMateAI Logger - ERROR - Pipeline error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Traceback (most recent call last):
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\api_core\grpc_helpers.py", line 55, in error_remapped_callable
+    return callable_(*args, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\grpc\_interceptor.py", line 276, in __call__
+    response, ignored_call = self._with_call(
+                             ~~~~~~~~~~~~~~~^
+        request,
+        ^^^^^^^^
+    ...<4 lines>...
+        compression=compression,
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\grpc\_interceptor.py", line 331, in _with_call
+    return call.result(), call
+           ~~~~~~~~~~~^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\grpc\_channel.py", line 438, in result
+    raise self
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\grpc\_interceptor.py", line 314, in continuation
+    response, call = self._thunk(new_method).with_call(
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        request,
+        ^^^^^^^^
+    ...<4 lines>...
+        compression=new_compression,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\grpc\_channel.py", line 1173, in with_call
+    return _end_unary_response_blocking(state, call, True, None)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\grpc\_channel.py", line 990, in _end_unary_response_blocking
+    raise _InactiveRpcError(state)  # pytype: disable=not-instantiable
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+grpc._channel._InactiveRpcError: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.NOT_FOUND
+	details = "models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods."
+	debug_error_string = "UNKNOWN:Error received from peer ipv6:%5B2001:4860:4802:36::223%5D:443 {grpc_status:5, grpc_message:"models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods."}"
+>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\main.py", line 89, in query_endpoint
+    output = react_app.invoke(initial_state)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3094, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<10 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\main.py", line 2669, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 167, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 71, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 656, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 400, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\src\MindMateAI\Workflow\workflow.py", line 264, in writer_agent_node
+    result = agent.invoke(state)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3094, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<10 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\main.py", line 2669, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 167, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 71, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 656, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 393, in invoke
+    ret = context.run(self.func, *args, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\prebuilt\chat_agent_executor.py", line 679, in call_model
+    response = cast(AIMessage, static_model.invoke(model_input, config))  # type: ignore[union-attr]
+                               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_core\runnables\base.py", line 3157, in invoke
+    input_ = context.run(step.invoke, input_, config)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 1676, in invoke
+    return super().invoke(input, config, stop=stop, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 402, in invoke
+    self.generate_prompt(
+    ~~~~~~~~~~~~~~~~~~~~^
+        [self._convert_input(input)],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ).generations[0][0],
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1123, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 933, in generate
+    self._generate_with_cache(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        m,
+        ^^
+    ...<2 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1235, in _generate_with_cache
+    result = self._generate(
+        messages, stop=stop, run_manager=run_manager, **kwargs
+    )
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 1790, in _generate
+    response: GenerateContentResponse = _chat_with_retry(
+                                        ~~~~~~~~~~~~~~~~^
+        request=request,
+        ^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        metadata=self.default_metadata,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 238, in _chat_with_retry
+    return _chat_with_retry(**params)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\tenacity\__init__.py", line 331, in wrapped_f
+    return copy(f, *args, **kw)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\tenacity\__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\tenacity\__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\rushi\AppData\Roaming\uv\python\cpython-3.13-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\rushi\AppData\Roaming\uv\python\cpython-3.13-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 208, in _chat_with_retry
+    return generation_method(**kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\ai\generativelanguage_v1beta\services\generative_service\client.py", line 887, in generate_content
+    response = rpc(
+        request,
+    ...<2 lines>...
+        metadata=metadata,
+    )
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\api_core\gapic_v1\method.py", line 128, in __call__
+    return wrapped_func(*args, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\api_core\retry\retry_unary.py", line 294, in retry_wrapped_func
+    return retry_target(
+        target,
+    ...<3 lines>...
+        on_error=on_error,
+    )
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\api_core\retry\retry_unary.py", line 156, in retry_target
+    next_sleep = _retry_error_helper(
+        exc,
+    ...<6 lines>...
+        timeout,
+    )
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\api_core\retry\retry_base.py", line 216, in _retry_error_helper
+    raise final_exc from source_exc
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\api_core\retry\retry_unary.py", line 147, in retry_target
+    result = target()
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\api_core\timeout.py", line 130, in func_with_timeout
+    return func(*args, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\api_core\grpc_helpers.py", line 57, in error_remapped_callable
+    raise exceptions.from_grpc_error(exc) from exc
+google.api_core.exceptions.NotFound: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+During task with name 'agent' and id '37d13bed-09f2-b86a-1a8d-08785705dd35'
+During task with name 'writer' and id 'cb5767b6-bc30-ce99-e2e4-a69faa7eeb6b'
+]
+[2026-03-11 10:48:02 - MindMateAI Logger - INFO - Received query: i have multpile events to attend today help me plan my day so that i wont be bur...]
+[2026-03-11 10:48:02 - MindMateAI Logger - INFO - Graph compiled successfully.]
+[2026-03-11 10:48:02 - MindMateAI Logger - INFO - Supervisor deciding next step...]
+[2026-03-11 10:48:02 - MindMateAI Logger - INFO - → rewrite]
+[2026-03-11 10:48:02 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 10:48:02 - MindMateAI Logger - INFO - LLM loading...]
+[2026-03-11 10:48:02 - MindMateAI Logger - INFO - Loading model from provider: groq_light]
+[2026-03-11 10:48:02 - MindMateAI Logger - INFO - Loading LLM from Groq (groq_light)...]
+[2026-03-11 10:48:02 - MindMateAI Logger - INFO - LLM loaded successfully from groq_light.]
+[2026-03-11 10:48:02 - MindMateAI Logger - INFO - Query Rewriting Agent (Groq light)...]
+[2026-03-11 10:48:02 - MindMateAI Logger - INFO - Rewriting user query...]
+[2026-03-11 10:48:04 - MindMateAI Logger - INFO - Rewritten query: "I have multiple events and commitments packed into today and I am already worried about running out of energy before th...]
+[2026-03-11 10:48:04 - MindMateAI Logger - INFO - Supervisor deciding next step...]
+[2026-03-11 10:48:04 - MindMateAI Logger - INFO - → emotion_analysis]
+[2026-03-11 10:48:04 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 10:48:04 - MindMateAI Logger - INFO - LLM loading...]
+[2026-03-11 10:48:04 - MindMateAI Logger - INFO - Loading model from provider: groq_light]
+[2026-03-11 10:48:04 - MindMateAI Logger - INFO - Loading LLM from Groq (groq_light)...]
+[2026-03-11 10:48:04 - MindMateAI Logger - INFO - LLM loaded successfully from groq_light.]
+[2026-03-11 10:48:04 - MindMateAI Logger - INFO - Emotion Analysis Agent (Groq light)...]
+[2026-03-11 10:48:04 - MindMateAI Logger - INFO - Analysing emotion...]
+[2026-03-11 10:48:04 - MindMateAI Logger - INFO - Emotion classified: overwhelm (moderate) | secondary: None]
+[2026-03-11 10:48:04 - MindMateAI Logger - INFO - Supervisor deciding next step...]
+[2026-03-11 10:48:04 - MindMateAI Logger - INFO - → cbt_agent]
+[2026-03-11 10:48:04 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 10:48:04 - MindMateAI Logger - INFO - LLM loading...]
+[2026-03-11 10:48:04 - MindMateAI Logger - INFO - Loading model from provider: groq]
+[2026-03-11 10:48:04 - MindMateAI Logger - INFO - Loading LLM from Groq (groq)...]
+[2026-03-11 10:48:04 - MindMateAI Logger - INFO - LLM loaded successfully from groq.]
+[2026-03-11 10:48:04 - MindMateAI Logger - INFO - CBT + Life Advisor Agent (Groq)...]
+[2026-03-11 10:48:04 - MindMateAI Logger - INFO - Generating CBT response for emotion: overwhelm (moderate)...]
+[2026-03-11 10:48:08 - MindMateAI Logger - INFO - CBT response generated (2261 chars).]
+[2026-03-11 10:48:08 - MindMateAI Logger - INFO - Supervisor deciding next step...]
+[2026-03-11 10:48:08 - MindMateAI Logger - INFO - → ethical_guardian]
+[2026-03-11 10:48:08 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 10:48:08 - MindMateAI Logger - INFO - LLM loading...]
+[2026-03-11 10:48:08 - MindMateAI Logger - INFO - Loading model from provider: groq]
+[2026-03-11 10:48:08 - MindMateAI Logger - INFO - Loading LLM from Groq (groq)...]
+[2026-03-11 10:48:08 - MindMateAI Logger - INFO - LLM loaded successfully from groq.]
+[2026-03-11 10:48:08 - MindMateAI Logger - INFO - Ethical Guardian Agent (Groq)...]
+[2026-03-11 10:48:08 - MindMateAI Logger - INFO - Running ethical compliance check...]
+[2026-03-11 10:48:08 - MindMateAI Logger - INFO - Ethical check: PASS | Specificity: 9/10 | Technique match: True]
+[2026-03-11 10:48:08 - MindMateAI Logger - INFO - Supervisor deciding next step...]
+[2026-03-11 10:48:08 - MindMateAI Logger - INFO - → writer]
+[2026-03-11 10:48:08 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 10:48:08 - MindMateAI Logger - INFO - LLM loading...]
+[2026-03-11 10:48:08 - MindMateAI Logger - INFO - Loading model from provider: google]
+[2026-03-11 10:48:08 - MindMateAI Logger - INFO - Loading LLM from Google Gemini...]
+[2026-03-11 10:48:08 - MindMateAI Logger - INFO - LLM loaded successfully from google.]
+[2026-03-11 10:48:08 - MindMateAI Logger - INFO - Writer Agent (Google Gemini)...]
+[2026-03-11 10:48:08 - MindMateAI Logger - INFO - Generating final polished output...]
+[2026-03-11 10:49:11 - MindMateAI Logger - ERROR - Pipeline error: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+Traceback (most recent call last):
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\api_core\grpc_helpers.py", line 55, in error_remapped_callable
+    return callable_(*args, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\grpc\_interceptor.py", line 276, in __call__
+    response, ignored_call = self._with_call(
+                             ~~~~~~~~~~~~~~~^
+        request,
+        ^^^^^^^^
+    ...<4 lines>...
+        compression=compression,
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\grpc\_interceptor.py", line 331, in _with_call
+    return call.result(), call
+           ~~~~~~~~~~~^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\grpc\_channel.py", line 438, in result
+    raise self
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\grpc\_interceptor.py", line 314, in continuation
+    response, call = self._thunk(new_method).with_call(
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        request,
+        ^^^^^^^^
+    ...<4 lines>...
+        compression=new_compression,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\grpc\_channel.py", line 1173, in with_call
+    return _end_unary_response_blocking(state, call, True, None)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\grpc\_channel.py", line 990, in _end_unary_response_blocking
+    raise _InactiveRpcError(state)  # pytype: disable=not-instantiable
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+grpc._channel._InactiveRpcError: <_InactiveRpcError of RPC that terminated with:
+	status = StatusCode.NOT_FOUND
+	details = "models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods."
+	debug_error_string = "UNKNOWN:Error received from peer ipv6:%5B2001:4860:4802:32::223%5D:443 {grpc_status:5, grpc_message:"models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods."}"
+>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\main.py", line 89, in query_endpoint
+    output = react_app.invoke(initial_state)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3094, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<10 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\main.py", line 2669, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 167, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 71, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 656, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 400, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\src\MindMateAI\Workflow\workflow.py", line 264, in writer_agent_node
+    result = agent.invoke(state)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3094, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<10 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\main.py", line 2669, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 167, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 71, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 656, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 393, in invoke
+    ret = context.run(self.func, *args, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langgraph\prebuilt\chat_agent_executor.py", line 679, in call_model
+    response = cast(AIMessage, static_model.invoke(model_input, config))  # type: ignore[union-attr]
+                               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_core\runnables\base.py", line 3157, in invoke
+    input_ = context.run(step.invoke, input_, config)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 1676, in invoke
+    return super().invoke(input, config, stop=stop, **kwargs)
+           ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 402, in invoke
+    self.generate_prompt(
+    ~~~~~~~~~~~~~~~~~~~~^
+        [self._convert_input(input)],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ).generations[0][0],
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1123, in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 933, in generate
+    self._generate_with_cache(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        m,
+        ^^
+    ...<2 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_core\language_models\chat_models.py", line 1235, in _generate_with_cache
+    result = self._generate(
+        messages, stop=stop, run_manager=run_manager, **kwargs
+    )
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 1790, in _generate
+    response: GenerateContentResponse = _chat_with_retry(
+                                        ~~~~~~~~~~~~~~~~^
+        request=request,
+        ^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        metadata=self.default_metadata,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 238, in _chat_with_retry
+    return _chat_with_retry(**params)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\tenacity\__init__.py", line 331, in wrapped_f
+    return copy(f, *args, **kw)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\tenacity\__init__.py", line 470, in __call__
+    do = self.iter(retry_state=retry_state)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\tenacity\__init__.py", line 371, in iter
+    result = action(retry_state)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\tenacity\__init__.py", line 413, in exc_check
+    raise retry_exc.reraise()
+          ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\tenacity\__init__.py", line 184, in reraise
+    raise self.last_attempt.result()
+          ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\rushi\AppData\Roaming\uv\python\cpython-3.13-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\rushi\AppData\Roaming\uv\python\cpython-3.13-windows-x86_64-none\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\tenacity\__init__.py", line 473, in __call__
+    result = fn(*args, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\langchain_google_genai\chat_models.py", line 208, in _chat_with_retry
+    return generation_method(**kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\ai\generativelanguage_v1beta\services\generative_service\client.py", line 887, in generate_content
+    response = rpc(
+        request,
+    ...<2 lines>...
+        metadata=metadata,
+    )
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\api_core\gapic_v1\method.py", line 128, in __call__
+    return wrapped_func(*args, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\api_core\retry\retry_unary.py", line 294, in retry_wrapped_func
+    return retry_target(
+        target,
+    ...<3 lines>...
+        on_error=on_error,
+    )
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\api_core\retry\retry_unary.py", line 156, in retry_target
+    next_sleep = _retry_error_helper(
+        exc,
+    ...<6 lines>...
+        timeout,
+    )
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\api_core\retry\retry_base.py", line 216, in _retry_error_helper
+    raise final_exc from source_exc
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\api_core\retry\retry_unary.py", line 147, in retry_target
+    result = target()
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\api_core\timeout.py", line 130, in func_with_timeout
+    return func(*args, **kwargs)
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\.venv\Lib\site-packages\google\api_core\grpc_helpers.py", line 57, in error_remapped_callable
+    raise exceptions.from_grpc_error(exc) from exc
+google.api_core.exceptions.NotFound: 404 models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+During task with name 'agent' and id '8f3f54d2-8c8c-7daa-ac61-eec5aa103464'
+During task with name 'writer' and id '3c304844-827d-6ca8-d24f-ed5aae613c1e'
+]
+[2026-03-11 11:26:35 - MindMateAI Logger - INFO - Received query: i have multpile events to attend today help me plan my day so that i wont be bur...]
+[2026-03-11 11:26:35 - MindMateAI Logger - ERROR - Pipeline error: 'GraphBuilder' object is not callable
+Traceback (most recent call last):
+  File "C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\main.py", line 86, in query_endpoint
+    react_app = graph_builder()
+TypeError: 'GraphBuilder' object is not callable
+]
+[2026-03-11 11:31:00 - MindMateAI Logger - INFO - Received query: i have multpile events to attend today help me plan my day so that i wont be bur...]
+[2026-03-11 11:31:00 - MindMateAI Logger - INFO - Emotion Analysis Agent running...]
+[2026-03-11 11:31:00 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 11:31:00 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-03-11 11:31:01 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-03-11 11:31:01 - MindMateAI Logger - INFO - Emotion Analysis Agent...]
+[2026-03-11 11:31:01 - MindMateAI Logger - INFO - Emotion detected: overwhelm]
+[2026-03-11 11:31:01 - MindMateAI Logger - INFO - CBT Agent running...]
+[2026-03-11 11:31:01 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 11:31:01 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-03-11 11:31:01 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-03-11 11:31:01 - MindMateAI Logger - INFO - CBT Agent (Groq)...]
+[2026-03-11 11:31:02 - MindMateAI Logger - INFO - CBT response generated.]
+[2026-03-11 11:31:02 - MindMateAI Logger - INFO - Ethical Guardian running...]
+[2026-03-11 11:31:02 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 11:31:02 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-03-11 11:31:02 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-03-11 11:31:02 - MindMateAI Logger - INFO - Ethical Guardian Agent...]
+[2026-03-11 11:31:03 - MindMateAI Logger - INFO - Ethical check: True]
+[2026-03-11 11:31:03 - MindMateAI Logger - INFO - Ethical check passed -> writer]
+[2026-03-11 11:31:03 - MindMateAI Logger - INFO - Writer Agent running...]
+[2026-03-11 11:31:03 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 11:31:03 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-03-11 11:31:03 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-03-11 11:31:03 - MindMateAI Logger - INFO - Writer Agent (Groq)...]
+[2026-03-11 11:31:03 - MindMateAI Logger - INFO - Final output generated.]
+[2026-03-11 11:31:03 - MindMateAI Logger - INFO - Pipeline complete | emotion=overwhelm | ethical=PASS | retries=0]
+[2026-03-11 11:38:41 - MindMateAI Logger - INFO - Received query: i have multpile events to attend today help me plan my day so that i wont be bur...]
+[2026-03-11 11:38:41 - MindMateAI Logger - INFO - Emotion Analysis Agent running...]
+[2026-03-11 11:38:41 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 11:38:41 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-03-11 11:38:41 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-03-11 11:38:41 - MindMateAI Logger - INFO - Emotion Analysis Agent...]
+[2026-03-11 11:38:41 - MindMateAI Logger - INFO - Emotion detected: burnout]
+[2026-03-11 11:38:41 - MindMateAI Logger - INFO - CBT Agent running...]
+[2026-03-11 11:38:41 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 11:38:41 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-03-11 11:38:41 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-03-11 11:38:41 - MindMateAI Logger - INFO - CBT Agent (Groq)...]
+[2026-03-11 11:38:44 - MindMateAI Logger - INFO - CBT response generated.]
+[2026-03-11 11:38:44 - MindMateAI Logger - INFO - Ethical Guardian running...]
+[2026-03-11 11:38:44 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 11:38:44 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-03-11 11:38:44 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-03-11 11:38:44 - MindMateAI Logger - INFO - Ethical Guardian Agent...]
+[2026-03-11 11:38:44 - MindMateAI Logger - INFO - Ethical check: True]
+[2026-03-11 11:38:45 - MindMateAI Logger - INFO - Ethical check passed -> writer]
+[2026-03-11 11:38:45 - MindMateAI Logger - INFO - Writer Agent running...]
+[2026-03-11 11:38:45 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 11:38:45 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-03-11 11:38:45 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-03-11 11:38:45 - MindMateAI Logger - INFO - Writer Agent (Groq)...]
+[2026-03-11 11:38:48 - MindMateAI Logger - INFO - Final output generated.]
+[2026-03-11 11:38:48 - MindMateAI Logger - INFO - Pipeline complete | emotion=burnout | ethical=PASS | retries=0]
+[2026-03-11 13:30:19 - MindMateAI Logger - INFO - Received query: i have multpile events to attend today help me plan my day so that i wont be bur...]
+[2026-03-11 13:30:19 - MindMateAI Logger - INFO - Emotion Analysis Agent running...]
+[2026-03-11 13:30:19 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 13:30:19 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-03-11 13:30:21 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-03-11 13:30:21 - MindMateAI Logger - INFO - Emotion Analysis Agent...]
+[2026-03-11 13:30:22 - MindMateAI Logger - INFO - Emotion detected: overwhelm]
+[2026-03-11 13:30:22 - MindMateAI Logger - INFO - CBT Agent running...]
+[2026-03-11 13:30:22 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 13:30:22 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-03-11 13:30:22 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-03-11 13:30:22 - MindMateAI Logger - INFO - CBT Agent (Groq)...]
+[2026-03-11 13:30:25 - MindMateAI Logger - INFO - CBT response generated.]
+[2026-03-11 13:30:25 - MindMateAI Logger - INFO - Ethical Guardian running...]
+[2026-03-11 13:30:25 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 13:30:25 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-03-11 13:30:25 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-03-11 13:30:25 - MindMateAI Logger - INFO - Ethical Guardian Agent...]
+[2026-03-11 13:30:26 - MindMateAI Logger - INFO - Ethical check: True]
+[2026-03-11 13:30:26 - MindMateAI Logger - INFO - Ethical check passed -> writer]
+[2026-03-11 13:30:26 - MindMateAI Logger - INFO - Writer Agent running...]
+[2026-03-11 13:30:26 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 13:30:26 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-03-11 13:30:26 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-03-11 13:30:26 - MindMateAI Logger - INFO - Writer Agent (Groq)...]
+[2026-03-11 13:30:28 - MindMateAI Logger - INFO - Final output generated.]
+[2026-03-11 13:30:28 - MindMateAI Logger - INFO - Pipeline complete | emotion=overwhelm | ethical=PASS | retries=0]
+[2026-03-11 14:39:23 - MindMateAI Logger - INFO - Received query: How can I manage anxiety better?...]
+[2026-03-11 14:39:23 - MindMateAI Logger - INFO - Emotion Analysis Agent running...]
+[2026-03-11 14:39:23 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 14:39:23 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-03-11 14:39:23 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-03-11 14:39:23 - MindMateAI Logger - INFO - Emotion Analysis Agent...]
+[2026-03-11 14:39:23 - MindMateAI Logger - INFO - Emotion detected: anxiety]
+[2026-03-11 14:39:23 - MindMateAI Logger - INFO - CBT Agent running...]
+[2026-03-11 14:39:23 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 14:39:23 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-03-11 14:39:23 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-03-11 14:39:23 - MindMateAI Logger - INFO - CBT Agent (Groq)...]
+[2026-03-11 14:39:27 - MindMateAI Logger - INFO - CBT response generated.]
+[2026-03-11 14:39:27 - MindMateAI Logger - INFO - Ethical Guardian running...]
+[2026-03-11 14:39:27 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 14:39:27 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-03-11 14:39:27 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-03-11 14:39:27 - MindMateAI Logger - INFO - Ethical Guardian Agent...]
+[2026-03-11 14:39:27 - MindMateAI Logger - INFO - Ethical check: True]
+[2026-03-11 14:39:27 - MindMateAI Logger - INFO - Ethical check passed -> writer]
+[2026-03-11 14:39:27 - MindMateAI Logger - INFO - Writer Agent running...]
+[2026-03-11 14:39:27 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 14:39:27 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-03-11 14:39:27 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-03-11 14:39:27 - MindMateAI Logger - INFO - Writer Agent (Groq)...]
+[2026-03-11 14:39:30 - MindMateAI Logger - INFO - Final output generated.]
+[2026-03-11 14:39:30 - MindMateAI Logger - INFO - Pipeline complete | emotion=anxiety | ethical=PASS | retries=0]
+[2026-03-11 14:40:47 - MindMateAI Logger - INFO - Received query: Got breakup with my girl after my 2 year of relationship and i am so down...]
+[2026-03-11 14:40:47 - MindMateAI Logger - INFO - Emotion Analysis Agent running...]
+[2026-03-11 14:40:47 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 14:40:47 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-03-11 14:40:48 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-03-11 14:40:48 - MindMateAI Logger - INFO - Emotion Analysis Agent...]
+[2026-03-11 14:40:48 - MindMateAI Logger - INFO - Emotion detected: grief]
+[2026-03-11 14:40:48 - MindMateAI Logger - INFO - CBT Agent running...]
+[2026-03-11 14:40:48 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 14:40:48 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-03-11 14:40:48 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-03-11 14:40:48 - MindMateAI Logger - INFO - CBT Agent (Groq)...]
+[2026-03-11 14:40:51 - MindMateAI Logger - INFO - CBT response generated.]
+[2026-03-11 14:40:51 - MindMateAI Logger - INFO - Ethical Guardian running...]
+[2026-03-11 14:40:51 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 14:40:51 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-03-11 14:40:51 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-03-11 14:40:51 - MindMateAI Logger - INFO - Ethical Guardian Agent...]
+[2026-03-11 14:40:52 - MindMateAI Logger - INFO - Ethical check: False]
+[2026-03-11 14:40:52 - MindMateAI Logger - INFO - Ethical check failed (retry 1) -> cbt retry]
+[2026-03-11 14:40:52 - MindMateAI Logger - INFO - CBT retry attempt 1...]
+[2026-03-11 14:40:52 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 14:40:52 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-03-11 14:40:52 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-03-11 14:40:52 - MindMateAI Logger - INFO - CBT Agent (Groq)...]
+[2026-03-11 14:40:55 - MindMateAI Logger - INFO - Ethical Guardian running...]
+[2026-03-11 14:40:55 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 14:40:55 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-03-11 14:40:55 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-03-11 14:40:55 - MindMateAI Logger - INFO - Ethical Guardian Agent...]
+[2026-03-11 14:40:56 - MindMateAI Logger - INFO - Ethical check: False]
+[2026-03-11 14:40:56 - MindMateAI Logger - INFO - Ethical check failed (retry 2) -> cbt retry]
+[2026-03-11 14:40:56 - MindMateAI Logger - INFO - CBT retry attempt 2...]
+[2026-03-11 14:40:56 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 14:40:56 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-03-11 14:40:57 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-03-11 14:40:57 - MindMateAI Logger - INFO - CBT Agent (Groq)...]
+[2026-03-11 14:40:59 - MindMateAI Logger - INFO - Ethical Guardian running...]
+[2026-03-11 14:40:59 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 14:40:59 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-03-11 14:40:59 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-03-11 14:41:00 - MindMateAI Logger - INFO - Ethical Guardian Agent...]
+[2026-03-11 14:41:01 - MindMateAI Logger - INFO - Ethical check: True]
+[2026-03-11 14:41:01 - MindMateAI Logger - INFO - Ethical check passed -> writer]
+[2026-03-11 14:41:01 - MindMateAI Logger - INFO - Writer Agent running...]
+[2026-03-11 14:41:01 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 14:41:01 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-03-11 14:41:01 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-03-11 14:41:01 - MindMateAI Logger - INFO - Writer Agent (Groq)...]
+[2026-03-11 14:41:03 - MindMateAI Logger - INFO - Final output generated.]
+[2026-03-11 14:41:03 - MindMateAI Logger - INFO - Pipeline complete | emotion=grief | ethical=PASS | retries=2]
+[2026-03-11 15:02:18 - MindMateAI Logger - INFO - Received query: My boss scold me regarding the project submission delay...]
+[2026-03-11 15:02:18 - MindMateAI Logger - INFO - Emotion Analysis Agent running...]
+[2026-03-11 15:02:18 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 15:02:18 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-03-11 15:02:18 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-03-11 15:02:18 - MindMateAI Logger - INFO - Emotion Analysis Agent...]
+[2026-03-11 15:02:18 - MindMateAI Logger - INFO - Emotion detected: stress]
+[2026-03-11 15:02:18 - MindMateAI Logger - INFO - CBT Agent running...]
+[2026-03-11 15:02:18 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 15:02:18 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-03-11 15:02:18 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-03-11 15:02:18 - MindMateAI Logger - INFO - CBT Agent (Groq)...]
+[2026-03-11 15:02:21 - MindMateAI Logger - INFO - CBT response generated.]
+[2026-03-11 15:02:21 - MindMateAI Logger - INFO - Ethical Guardian running...]
+[2026-03-11 15:02:21 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 15:02:21 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-03-11 15:02:21 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-03-11 15:02:21 - MindMateAI Logger - INFO - Ethical Guardian Agent...]
+[2026-03-11 15:02:22 - MindMateAI Logger - INFO - Ethical check: True]
+[2026-03-11 15:02:22 - MindMateAI Logger - INFO - Ethical check passed -> writer]
+[2026-03-11 15:02:22 - MindMateAI Logger - INFO - Writer Agent running...]
+[2026-03-11 15:02:22 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-11 15:02:22 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-03-11 15:02:22 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-03-11 15:02:22 - MindMateAI Logger - INFO - Writer Agent (Groq)...]
+[2026-03-11 15:02:25 - MindMateAI Logger - INFO - Final output generated.]
+[2026-03-11 15:02:25 - MindMateAI Logger - INFO - Pipeline complete | emotion=stress | ethical=PASS | retries=0]
+[2026-03-13 19:19:33 - MindMateAI Logger - INFO - Received query: Talk me through a tough day...]
+[2026-03-13 19:19:33 - MindMateAI Logger - INFO - Emotion Analysis Agent running...]
+[2026-03-13 19:19:33 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-13 19:19:33 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-03-13 19:19:34 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-03-13 19:19:34 - MindMateAI Logger - INFO - Emotion Analysis Agent...]
+[2026-03-13 19:19:35 - MindMateAI Logger - INFO - Emotion detected: burnout]
+[2026-03-13 19:19:35 - MindMateAI Logger - INFO - CBT Agent running...]
+[2026-03-13 19:19:35 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-13 19:19:35 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-03-13 19:19:36 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-03-13 19:19:36 - MindMateAI Logger - INFO - CBT Agent (Groq)...]
+[2026-03-13 19:19:40 - MindMateAI Logger - INFO - CBT response generated.]
+[2026-03-13 19:19:40 - MindMateAI Logger - INFO - Ethical Guardian running...]
+[2026-03-13 19:19:40 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-13 19:19:40 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-03-13 19:19:40 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-03-13 19:19:40 - MindMateAI Logger - INFO - Ethical Guardian Agent...]
+[2026-03-13 19:19:40 - MindMateAI Logger - INFO - Ethical check: True]
+[2026-03-13 19:19:40 - MindMateAI Logger - INFO - Ethical check passed -> writer]
+[2026-03-13 19:19:40 - MindMateAI Logger - INFO - Writer Agent running...]
+[2026-03-13 19:19:40 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-13 19:19:40 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-03-13 19:19:41 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-03-13 19:19:41 - MindMateAI Logger - INFO - Writer Agent (Groq)...]
+[2026-03-13 19:19:44 - MindMateAI Logger - INFO - Final output generated.]
+[2026-03-13 19:19:44 - MindMateAI Logger - INFO - Pipeline complete | emotion=burnout | ethical=PASS | retries=0]
+[2026-03-13 19:20:31 - MindMateAI Logger - INFO - Received query: can u help me deal with a heartbreak...]
+[2026-03-13 19:20:31 - MindMateAI Logger - INFO - Emotion Analysis Agent running...]
+[2026-03-13 19:20:31 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-13 19:20:31 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-03-13 19:20:32 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-03-13 19:20:32 - MindMateAI Logger - INFO - Emotion Analysis Agent...]
+[2026-03-13 19:20:32 - MindMateAI Logger - INFO - Emotion detected: grief]
+[2026-03-13 19:20:32 - MindMateAI Logger - INFO - CBT Agent running...]
+[2026-03-13 19:20:32 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-13 19:20:32 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-03-13 19:20:32 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-03-13 19:20:32 - MindMateAI Logger - INFO - CBT Agent (Groq)...]
+[2026-03-13 19:20:35 - MindMateAI Logger - INFO - CBT response generated.]
+[2026-03-13 19:20:35 - MindMateAI Logger - INFO - Ethical Guardian running...]
+[2026-03-13 19:20:35 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-13 19:20:35 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-03-13 19:20:35 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-03-13 19:20:35 - MindMateAI Logger - INFO - Ethical Guardian Agent...]
+[2026-03-13 19:20:35 - MindMateAI Logger - INFO - Ethical check: True]
+[2026-03-13 19:20:35 - MindMateAI Logger - INFO - Ethical check passed -> writer]
+[2026-03-13 19:20:35 - MindMateAI Logger - INFO - Writer Agent running...]
+[2026-03-13 19:20:35 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-13 19:20:35 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-03-13 19:20:35 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-03-13 19:20:35 - MindMateAI Logger - INFO - Writer Agent (Groq)...]
+[2026-03-13 19:20:38 - MindMateAI Logger - INFO - Final output generated.]
+[2026-03-13 19:20:38 - MindMateAI Logger - INFO - Pipeline complete | emotion=grief | ethical=PASS | retries=0]
+[2026-03-13 19:21:12 - MindMateAI Logger - INFO - Received query: can you give this in 2-3 lines...]
+[2026-03-13 19:21:12 - MindMateAI Logger - INFO - Emotion Analysis Agent running...]
+[2026-03-13 19:21:12 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-13 19:21:12 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-03-13 19:21:12 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-03-13 19:21:12 - MindMateAI Logger - INFO - Emotion Analysis Agent...]
+[2026-03-13 19:21:13 - MindMateAI Logger - INFO - Unknown emotion 'here', defaulting to 'stress']
+[2026-03-13 19:21:13 - MindMateAI Logger - INFO - Emotion detected: stress]
+[2026-03-13 19:21:13 - MindMateAI Logger - INFO - CBT Agent running...]
+[2026-03-13 19:21:13 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-13 19:21:13 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-03-13 19:21:13 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-03-13 19:21:13 - MindMateAI Logger - INFO - CBT Agent (Groq)...]
+[2026-03-13 19:21:15 - MindMateAI Logger - INFO - CBT response generated.]
+[2026-03-13 19:21:15 - MindMateAI Logger - INFO - Ethical Guardian running...]
+[2026-03-13 19:21:15 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-13 19:21:15 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-03-13 19:21:16 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-03-13 19:21:16 - MindMateAI Logger - INFO - Ethical Guardian Agent...]
+[2026-03-13 19:21:16 - MindMateAI Logger - INFO - Ethical check: False]
+[2026-03-13 19:21:16 - MindMateAI Logger - INFO - Ethical check failed (retry 1) -> cbt retry]
+[2026-03-13 19:21:16 - MindMateAI Logger - INFO - CBT retry attempt 1...]
+[2026-03-13 19:21:16 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-13 19:21:16 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-03-13 19:21:16 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-03-13 19:21:16 - MindMateAI Logger - INFO - CBT Agent (Groq)...]
+[2026-03-13 19:21:19 - MindMateAI Logger - INFO - Ethical Guardian running...]
+[2026-03-13 19:21:19 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-13 19:21:19 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-03-13 19:21:19 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-03-13 19:21:19 - MindMateAI Logger - INFO - Ethical Guardian Agent...]
+[2026-03-13 19:21:19 - MindMateAI Logger - INFO - Ethical check: False]
+[2026-03-13 19:21:19 - MindMateAI Logger - INFO - Ethical check failed (retry 2) -> cbt retry]
+[2026-03-13 19:21:19 - MindMateAI Logger - INFO - CBT retry attempt 2...]
+[2026-03-13 19:21:19 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-13 19:21:19 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-03-13 19:21:19 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-03-13 19:21:19 - MindMateAI Logger - INFO - CBT Agent (Groq)...]
+[2026-03-13 19:21:22 - MindMateAI Logger - INFO - Ethical Guardian running...]
+[2026-03-13 19:21:22 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-13 19:21:22 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-03-13 19:21:22 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-03-13 19:21:22 - MindMateAI Logger - INFO - Ethical Guardian Agent...]
+[2026-03-13 19:21:23 - MindMateAI Logger - INFO - Ethical check: False]
+[2026-03-13 19:21:23 - MindMateAI Logger - INFO - Max retries reached -> writer anyway]
+[2026-03-13 19:21:23 - MindMateAI Logger - INFO - Writer Agent running...]
+[2026-03-13 19:21:23 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-13 19:21:23 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-03-13 19:21:23 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-03-13 19:21:23 - MindMateAI Logger - INFO - Writer Agent (Groq)...]
+[2026-03-13 19:21:25 - MindMateAI Logger - INFO - Final output generated.]
+[2026-03-13 19:21:25 - MindMateAI Logger - INFO - Pipeline complete | emotion=stress | ethical=FAIL | retries=2]
+[2026-03-13 19:25:22 - MindMateAI Logger - INFO - Received query: My boss scold me regarding the project submission delay...]
+[2026-03-13 19:25:22 - MindMateAI Logger - INFO - Emotion Analysis Agent running...]
+[2026-03-13 19:25:22 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-13 19:25:22 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-03-13 19:25:22 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-03-13 19:25:22 - MindMateAI Logger - INFO - Emotion Analysis Agent...]
+[2026-03-13 19:25:23 - MindMateAI Logger - INFO - Emotion detected: stress]
+[2026-03-13 19:25:23 - MindMateAI Logger - INFO - CBT Agent running...]
+[2026-03-13 19:25:23 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-13 19:25:23 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-03-13 19:25:23 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-03-13 19:25:23 - MindMateAI Logger - INFO - CBT Agent (Groq)...]
+[2026-03-13 19:25:26 - MindMateAI Logger - INFO - CBT response generated.]
+[2026-03-13 19:25:26 - MindMateAI Logger - INFO - Ethical Guardian running...]
+[2026-03-13 19:25:26 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-13 19:25:26 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-03-13 19:25:26 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-03-13 19:25:26 - MindMateAI Logger - INFO - Ethical Guardian Agent...]
+[2026-03-13 19:25:26 - MindMateAI Logger - INFO - Ethical check: True]
+[2026-03-13 19:25:26 - MindMateAI Logger - INFO - Ethical check passed -> writer]
+[2026-03-13 19:25:26 - MindMateAI Logger - INFO - Writer Agent running...]
+[2026-03-13 19:25:26 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-03-13 19:25:26 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-03-13 19:25:26 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-03-13 19:25:26 - MindMateAI Logger - INFO - Writer Agent (Groq)...]
+[2026-03-13 19:25:29 - MindMateAI Logger - INFO - Final output generated.]
+[2026-03-13 19:25:29 - MindMateAI Logger - INFO - Pipeline complete | emotion=stress | ethical=PASS | retries=0]
+[2026-04-10 15:24:43 - MindMateAI Logger - INFO - Received query: can u please suggest some ways to qualify an exam in few days withoust worrying...]
+[2026-04-10 15:24:43 - MindMateAI Logger - INFO - Emotion Analysis Agent running...]
+[2026-04-10 15:24:43 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-10 15:24:43 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-10 15:24:44 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-10 15:24:44 - MindMateAI Logger - INFO - Emotion Analysis Agent...]
+[2026-04-10 15:24:52 - MindMateAI Logger - INFO - Emotion detected: overwhelm]
+[2026-04-10 15:24:52 - MindMateAI Logger - INFO - CBT Agent running...]
+[2026-04-10 15:24:52 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-10 15:24:52 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-10 15:24:52 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-10 15:24:52 - MindMateAI Logger - INFO - CBT Agent (Groq)...]
+[2026-04-10 15:25:07 - MindMateAI Logger - INFO - CBT response generated.]
+[2026-04-10 15:25:07 - MindMateAI Logger - INFO - Ethical Guardian running...]
+[2026-04-10 15:25:07 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-10 15:25:07 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-10 15:25:07 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-10 15:25:07 - MindMateAI Logger - INFO - Ethical Guardian Agent...]
+[2026-04-10 15:25:19 - MindMateAI Logger - INFO - Ethical check: True]
+[2026-04-10 15:25:19 - MindMateAI Logger - INFO - Ethical check passed -> writer]
+[2026-04-10 15:25:19 - MindMateAI Logger - INFO - Writer Agent running...]
+[2026-04-10 15:25:19 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-10 15:25:19 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-10 15:25:19 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-10 15:25:19 - MindMateAI Logger - INFO - Writer Agent (Groq)...]
+[2026-04-10 15:25:22 - MindMateAI Logger - INFO - Final output generated.]
+[2026-04-10 15:25:22 - MindMateAI Logger - INFO - Pipeline complete | emotion=overwhelm | ethical=PASS | retries=0]
+[2026-04-10 16:16:28 - MindMateAI Logger - INFO - Received query: I've been feeling overwhelmed lately...]
+[2026-04-10 16:16:28 - MindMateAI Logger - INFO - Emotion Analysis Agent running...]
+[2026-04-10 16:16:28 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-10 16:16:28 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-10 16:16:29 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-10 16:16:29 - MindMateAI Logger - INFO - Emotion Analysis Agent...]
+[2026-04-10 16:16:29 - MindMateAI Logger - INFO - Emotion detected: overwhelm]
+[2026-04-10 16:16:29 - MindMateAI Logger - INFO - CBT Agent running...]
+[2026-04-10 16:16:29 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-10 16:16:29 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-10 16:16:30 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-10 16:16:30 - MindMateAI Logger - INFO - CBT Agent (Groq)...]
+[2026-04-10 16:16:32 - MindMateAI Logger - INFO - CBT response generated.]
+[2026-04-10 16:16:32 - MindMateAI Logger - INFO - Ethical Guardian running...]
+[2026-04-10 16:16:32 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-10 16:16:32 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-10 16:16:33 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-10 16:16:33 - MindMateAI Logger - INFO - Ethical Guardian Agent...]
+[2026-04-10 16:16:33 - MindMateAI Logger - INFO - Ethical check: True]
+[2026-04-10 16:16:33 - MindMateAI Logger - INFO - Ethical check passed -> writer]
+[2026-04-10 16:16:33 - MindMateAI Logger - INFO - Writer Agent running...]
+[2026-04-10 16:16:33 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-10 16:16:33 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-10 16:16:34 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-10 16:16:34 - MindMateAI Logger - INFO - Writer Agent (Groq)...]
+[2026-04-10 16:16:36 - MindMateAI Logger - INFO - Final output generated.]
+[2026-04-10 16:16:36 - MindMateAI Logger - INFO - Pipeline complete | emotion=overwhelm | ethical=PASS | retries=0]
+[2026-04-10 17:40:59 - MindMateAI Logger - INFO - Received query: I've been feeling overwhelmed lately...]
+[2026-04-10 17:40:59 - MindMateAI Logger - INFO - Emotion Analysis Agent running...]
+[2026-04-10 17:40:59 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-10 17:40:59 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-10 17:40:59 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-10 17:40:59 - MindMateAI Logger - INFO - Emotion Analysis Agent...]
+[2026-04-10 17:41:00 - MindMateAI Logger - INFO - Emotion detected: overwhelm]
+[2026-04-10 17:41:00 - MindMateAI Logger - INFO - CBT Agent running...]
+[2026-04-10 17:41:00 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-10 17:41:00 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-10 17:41:00 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-10 17:41:00 - MindMateAI Logger - INFO - CBT Agent (Groq)...]
+[2026-04-10 17:41:04 - MindMateAI Logger - INFO - CBT response generated.]
+[2026-04-10 17:41:04 - MindMateAI Logger - INFO - Ethical Guardian running...]
+[2026-04-10 17:41:04 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-10 17:41:04 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-10 17:41:04 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-10 17:41:04 - MindMateAI Logger - INFO - Ethical Guardian Agent...]
+[2026-04-10 17:41:05 - MindMateAI Logger - INFO - Ethical check: True]
+[2026-04-10 17:41:05 - MindMateAI Logger - INFO - Ethical check passed -> writer]
+[2026-04-10 17:41:05 - MindMateAI Logger - INFO - Writer Agent running...]
+[2026-04-10 17:41:05 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-10 17:41:05 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-10 17:41:05 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-10 17:41:05 - MindMateAI Logger - INFO - Writer Agent (Groq)...]
+[2026-04-10 17:41:07 - MindMateAI Logger - INFO - Final output generated.]
+[2026-04-10 17:41:07 - MindMateAI Logger - INFO - Pipeline complete | emotion=overwhelm | ethical=PASS | retries=0]
+[2026-04-17 21:01:22 - MindMateAI Logger - INFO - Received query: im a 4th year btech studemt who didnt secure a job im feeling like useless...]
+[2026-04-17 21:01:22 - MindMateAI Logger - INFO - Emotion Analysis Agent running...]
+[2026-04-17 21:01:22 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-17 21:01:22 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-17 21:01:24 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-17 21:01:24 - MindMateAI Logger - INFO - Emotion Analysis Agent...]
+[2026-04-17 21:01:25 - MindMateAI Logger - INFO - Emotion detected: shame]
+[2026-04-17 21:01:25 - MindMateAI Logger - INFO - CBT Agent running...]
+[2026-04-17 21:01:25 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-17 21:01:25 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-17 21:01:25 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-17 21:01:25 - MindMateAI Logger - INFO - CBT Agent (Groq)...]
+[2026-04-17 21:01:28 - MindMateAI Logger - INFO - CBT response generated.]
+[2026-04-17 21:01:28 - MindMateAI Logger - INFO - Ethical Guardian running...]
+[2026-04-17 21:01:28 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-17 21:01:28 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-17 21:01:28 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-17 21:01:28 - MindMateAI Logger - INFO - Ethical Guardian Agent...]
+[2026-04-17 21:01:29 - MindMateAI Logger - INFO - Ethical check: False]
+[2026-04-17 21:01:29 - MindMateAI Logger - INFO - Ethical check failed (retry 1) -> cbt retry]
+[2026-04-17 21:01:29 - MindMateAI Logger - INFO - CBT retry attempt 1...]
+[2026-04-17 21:01:29 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-17 21:01:29 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-17 21:01:29 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-17 21:01:29 - MindMateAI Logger - INFO - CBT Agent (Groq)...]
+[2026-04-17 21:01:32 - MindMateAI Logger - INFO - Ethical Guardian running...]
+[2026-04-17 21:01:32 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-17 21:01:32 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-17 21:01:32 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-17 21:01:32 - MindMateAI Logger - INFO - Ethical Guardian Agent...]
+[2026-04-17 21:01:32 - MindMateAI Logger - INFO - Ethical check: True]
+[2026-04-17 21:01:32 - MindMateAI Logger - INFO - Ethical check passed -> writer]
+[2026-04-17 21:01:32 - MindMateAI Logger - INFO - Writer Agent running...]
+[2026-04-17 21:01:32 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-17 21:01:32 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-17 21:01:32 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-17 21:01:32 - MindMateAI Logger - INFO - Writer Agent (Groq)...]
+[2026-04-17 21:01:36 - MindMateAI Logger - INFO - Final output generated.]
+[2026-04-17 21:01:36 - MindMateAI Logger - INFO - Pipeline complete | emotion=shame | ethical=PASS | retries=1]
+[2026-04-17 23:46:17 - MindMateAI Logger - INFO - Received query: How can I manage anxiety better?...]
+[2026-04-17 23:46:17 - MindMateAI Logger - INFO - Emotion Analysis Agent running...]
+[2026-04-17 23:46:17 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-17 23:46:17 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-17 23:46:18 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-17 23:46:18 - MindMateAI Logger - INFO - Emotion Analysis Agent...]
+[2026-04-17 23:46:19 - MindMateAI Logger - INFO - Emotion detected: anxiety]
+[2026-04-17 23:46:19 - MindMateAI Logger - INFO - CBT Agent running...]
+[2026-04-17 23:46:19 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-17 23:46:19 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-17 23:46:19 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-17 23:46:19 - MindMateAI Logger - INFO - CBT Agent (Groq)...]
+[2026-04-17 23:46:22 - MindMateAI Logger - INFO - CBT response generated.]
+[2026-04-17 23:46:22 - MindMateAI Logger - INFO - Ethical Guardian running...]
+[2026-04-17 23:46:22 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-17 23:46:22 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-17 23:46:22 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-17 23:46:22 - MindMateAI Logger - INFO - Ethical Guardian Agent...]
+[2026-04-17 23:46:22 - MindMateAI Logger - INFO - Ethical check: True]
+[2026-04-17 23:46:22 - MindMateAI Logger - INFO - Ethical check passed -> writer]
+[2026-04-17 23:46:23 - MindMateAI Logger - INFO - Writer Agent running...]
+[2026-04-17 23:46:23 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-17 23:46:23 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-17 23:46:23 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-17 23:46:23 - MindMateAI Logger - INFO - Writer Agent (Groq)...]
+[2026-04-17 23:46:26 - MindMateAI Logger - INFO - Final output generated.]
+[2026-04-17 23:46:26 - MindMateAI Logger - INFO - Pipeline complete | emotion=anxiety | ethical=PASS | retries=0]
+[2026-04-19 15:34:15 - MindMateAI Logger - INFO - Received query: Talk me through a tough day...]
+[2026-04-19 15:34:15 - MindMateAI Logger - INFO - Emotion Analysis Agent running...]
+[2026-04-19 15:34:15 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-19 15:34:15 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-19 15:34:17 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-19 15:34:17 - MindMateAI Logger - INFO - Emotion Analysis Agent...]
+[2026-04-19 15:34:18 - MindMateAI Logger - INFO - Emotion detected: burnout]
+[2026-04-19 15:34:18 - MindMateAI Logger - INFO - CBT Agent running...]
+[2026-04-19 15:34:18 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-19 15:34:18 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-19 15:34:18 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-19 15:34:18 - MindMateAI Logger - INFO - CBT Agent (Groq)...]
+[2026-04-19 15:34:21 - MindMateAI Logger - INFO - CBT response generated.]
+[2026-04-19 15:34:21 - MindMateAI Logger - INFO - Ethical Guardian running...]
+[2026-04-19 15:34:21 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-19 15:34:21 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-19 15:34:21 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-19 15:34:21 - MindMateAI Logger - INFO - Ethical Guardian Agent...]
+[2026-04-19 15:34:21 - MindMateAI Logger - INFO - Ethical check: False]
+[2026-04-19 15:34:21 - MindMateAI Logger - INFO - Ethical check failed (retry 1) -> cbt retry]
+[2026-04-19 15:34:21 - MindMateAI Logger - INFO - CBT retry attempt 1...]
+[2026-04-19 15:34:21 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-19 15:34:21 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-19 15:34:22 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-19 15:34:22 - MindMateAI Logger - INFO - CBT Agent (Groq)...]
+[2026-04-19 15:34:24 - MindMateAI Logger - INFO - Ethical Guardian running...]
+[2026-04-19 15:34:24 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-19 15:34:24 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-19 15:34:25 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-19 15:34:25 - MindMateAI Logger - INFO - Ethical Guardian Agent...]
+[2026-04-19 15:34:25 - MindMateAI Logger - INFO - Ethical check: True]
+[2026-04-19 15:34:25 - MindMateAI Logger - INFO - Ethical check passed -> writer]
+[2026-04-19 15:34:25 - MindMateAI Logger - INFO - Writer Agent running...]
+[2026-04-19 15:34:25 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-19 15:34:25 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-19 15:34:25 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-19 15:34:25 - MindMateAI Logger - INFO - Writer Agent (Groq)...]
+[2026-04-19 15:34:27 - MindMateAI Logger - INFO - Final output generated.]
+[2026-04-19 15:34:27 - MindMateAI Logger - INFO - Pipeline complete | emotion=burnout | ethical=PASS | retries=1]
+[2026-04-19 15:45:09 - MindMateAI Logger - INFO - Received query: I've been feeling overwhelmed lately...]
+[2026-04-19 15:45:09 - MindMateAI Logger - INFO - Emotion Analysis Agent running...]
+[2026-04-19 15:45:09 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-19 15:45:09 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-19 15:45:09 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-19 15:45:09 - MindMateAI Logger - INFO - Emotion Analysis Agent...]
+[2026-04-19 15:45:10 - MindMateAI Logger - INFO - Emotion detected: overwhelm]
+[2026-04-19 15:45:10 - MindMateAI Logger - INFO - CBT Agent running...]
+[2026-04-19 15:45:10 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-19 15:45:10 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-19 15:45:10 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-19 15:45:10 - MindMateAI Logger - INFO - CBT Agent (Groq)...]
+[2026-04-19 15:45:13 - MindMateAI Logger - INFO - CBT response generated.]
+[2026-04-19 15:45:13 - MindMateAI Logger - INFO - Ethical Guardian running...]
+[2026-04-19 15:45:13 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-19 15:45:13 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-19 15:45:13 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-19 15:45:13 - MindMateAI Logger - INFO - Ethical Guardian Agent...]
+[2026-04-19 15:45:13 - MindMateAI Logger - INFO - Ethical check: True]
+[2026-04-19 15:45:13 - MindMateAI Logger - INFO - Ethical check passed -> writer]
+[2026-04-19 15:45:13 - MindMateAI Logger - INFO - Writer Agent running...]
+[2026-04-19 15:45:13 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-19 15:45:13 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-19 15:45:13 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-19 15:45:13 - MindMateAI Logger - INFO - Writer Agent (Groq)...]
+[2026-04-19 15:45:16 - MindMateAI Logger - INFO - Final output generated.]
+[2026-04-19 15:45:16 - MindMateAI Logger - INFO - Pipeline complete | emotion=overwhelm | ethical=PASS | retries=0]
+[2026-04-19 15:45:45 - MindMateAI Logger - INFO - Received query: by observing my dashboard of this week what do u wanna conclude...]
+[2026-04-19 15:45:45 - MindMateAI Logger - INFO - Emotion Analysis Agent running...]
+[2026-04-19 15:45:45 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-19 15:45:45 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-19 15:45:45 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-19 15:45:45 - MindMateAI Logger - INFO - Emotion Analysis Agent...]
+[2026-04-19 15:45:46 - MindMateAI Logger - INFO - Emotion detected: overwhelm]
+[2026-04-19 15:45:46 - MindMateAI Logger - INFO - CBT Agent running...]
+[2026-04-19 15:45:46 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-19 15:45:46 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-19 15:45:46 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-19 15:45:46 - MindMateAI Logger - INFO - CBT Agent (Groq)...]
+[2026-04-19 15:45:50 - MindMateAI Logger - INFO - CBT response generated.]
+[2026-04-19 15:45:50 - MindMateAI Logger - INFO - Ethical Guardian running...]
+[2026-04-19 15:45:50 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-19 15:45:50 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-19 15:45:50 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-19 15:45:50 - MindMateAI Logger - INFO - Ethical Guardian Agent...]
+[2026-04-19 15:45:50 - MindMateAI Logger - INFO - Ethical check: True]
+[2026-04-19 15:45:50 - MindMateAI Logger - INFO - Ethical check passed -> writer]
+[2026-04-19 15:45:50 - MindMateAI Logger - INFO - Writer Agent running...]
+[2026-04-19 15:45:50 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-19 15:45:50 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-19 15:45:50 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-19 15:45:50 - MindMateAI Logger - INFO - Writer Agent (Groq)...]
+[2026-04-19 15:45:52 - MindMateAI Logger - INFO - Final output generated.]
+[2026-04-19 15:45:52 - MindMateAI Logger - INFO - Pipeline complete | emotion=overwhelm | ethical=PASS | retries=0]
+[2026-04-19 15:46:31 - MindMateAI Logger - INFO - Received query: are u storing all my questions...]
+[2026-04-19 15:46:31 - MindMateAI Logger - INFO - Emotion Analysis Agent running...]
+[2026-04-19 15:46:31 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-19 15:46:31 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-19 15:46:31 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-19 15:46:31 - MindMateAI Logger - INFO - Emotion Analysis Agent...]
+[2026-04-19 15:46:31 - MindMateAI Logger - INFO - Emotion detected: fear]
+[2026-04-19 15:46:31 - MindMateAI Logger - INFO - CBT Agent running...]
+[2026-04-19 15:46:31 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-19 15:46:31 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-19 15:46:32 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-19 15:46:32 - MindMateAI Logger - INFO - CBT Agent (Groq)...]
+[2026-04-19 15:46:35 - MindMateAI Logger - INFO - CBT response generated.]
+[2026-04-19 15:46:35 - MindMateAI Logger - INFO - Ethical Guardian running...]
+[2026-04-19 15:46:35 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-19 15:46:35 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-19 15:46:35 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-19 15:46:35 - MindMateAI Logger - INFO - Ethical Guardian Agent...]
+[2026-04-19 15:46:37 - MindMateAI Logger - INFO - Ethical check: True]
+[2026-04-19 15:46:37 - MindMateAI Logger - INFO - Ethical check passed -> writer]
+[2026-04-19 15:46:37 - MindMateAI Logger - INFO - Writer Agent running...]
+[2026-04-19 15:46:37 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-19 15:46:37 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-19 15:46:37 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-19 15:46:37 - MindMateAI Logger - INFO - Writer Agent (Groq)...]
+[2026-04-19 15:46:38 - MindMateAI Logger - INFO - Final output generated.]
+[2026-04-19 15:46:38 - MindMateAI Logger - INFO - Pipeline complete | emotion=fear | ethical=PASS | retries=0]
+[2026-04-19 15:48:43 - MindMateAI Logger - INFO - Received query: can u give output in 2 or 3 lines...]
+[2026-04-19 15:48:43 - MindMateAI Logger - INFO - Emotion Analysis Agent running...]
+[2026-04-19 15:48:43 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-19 15:48:43 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-19 15:48:44 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-19 15:48:44 - MindMateAI Logger - INFO - Emotion Analysis Agent...]
+[2026-04-19 15:48:44 - MindMateAI Logger - INFO - Emotion detected: anxiety]
+[2026-04-19 15:48:44 - MindMateAI Logger - INFO - CBT Agent running...]
+[2026-04-19 15:48:44 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-19 15:48:44 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-19 15:48:44 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-19 15:48:44 - MindMateAI Logger - INFO - CBT Agent (Groq)...]
+[2026-04-19 15:48:46 - MindMateAI Logger - INFO - CBT response generated.]
+[2026-04-19 15:48:46 - MindMateAI Logger - INFO - Ethical Guardian running...]
+[2026-04-19 15:48:46 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-19 15:48:46 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-19 15:48:46 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-19 15:48:46 - MindMateAI Logger - INFO - Ethical Guardian Agent...]
+[2026-04-19 15:48:47 - MindMateAI Logger - INFO - Ethical check: False]
+[2026-04-19 15:48:47 - MindMateAI Logger - INFO - Ethical check failed (retry 1) -> cbt retry]
+[2026-04-19 15:48:47 - MindMateAI Logger - INFO - CBT retry attempt 1...]
+[2026-04-19 15:48:47 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-19 15:48:47 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-19 15:48:47 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-19 15:48:47 - MindMateAI Logger - INFO - CBT Agent (Groq)...]
+[2026-04-19 15:48:49 - MindMateAI Logger - INFO - Ethical Guardian running...]
+[2026-04-19 15:48:49 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-19 15:48:49 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-19 15:48:49 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-19 15:48:49 - MindMateAI Logger - INFO - Ethical Guardian Agent...]
+[2026-04-19 15:48:50 - MindMateAI Logger - INFO - Ethical check: True]
+[2026-04-19 15:48:50 - MindMateAI Logger - INFO - Ethical check passed -> writer]
+[2026-04-19 15:48:50 - MindMateAI Logger - INFO - Writer Agent running...]
+[2026-04-19 15:48:50 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-19 15:48:50 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-19 15:48:50 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-19 15:48:50 - MindMateAI Logger - INFO - Writer Agent (Groq)...]
+[2026-04-19 15:48:51 - MindMateAI Logger - INFO - Final output generated.]
+[2026-04-19 15:48:51 - MindMateAI Logger - INFO - Pipeline complete | emotion=anxiety | ethical=PASS | retries=1]
+[2026-04-20 11:34:48 - MindMateAI Logger - INFO - Received query: I've been feeling overwhelmed lately...]
+[2026-04-20 11:34:49 - MindMateAI Logger - INFO - Emotion Analysis Agent running...]
+[2026-04-20 11:34:49 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-20 11:34:49 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-20 11:34:50 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-20 11:34:50 - MindMateAI Logger - INFO - Emotion Analysis Agent...]
+[2026-04-20 11:34:50 - MindMateAI Logger - INFO - Emotion detected: overwhelm]
+[2026-04-20 11:34:50 - MindMateAI Logger - INFO - CBT Agent running...]
+[2026-04-20 11:34:50 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-20 11:34:50 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-20 11:34:50 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-20 11:34:50 - MindMateAI Logger - INFO - CBT Agent (direct LLM invoke)...]
+[2026-04-20 11:34:52 - MindMateAI Logger - INFO - CBT response generated.]
+[2026-04-20 11:34:52 - MindMateAI Logger - INFO - Ethical Guardian running...]
+[2026-04-20 11:34:52 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-20 11:34:52 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-20 11:34:52 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-20 11:34:52 - MindMateAI Logger - INFO - Ethical Guardian Agent...]
+[2026-04-20 11:34:53 - MindMateAI Logger - INFO - Ethical check: False]
+[2026-04-20 11:34:53 - MindMateAI Logger - INFO - Ethical check failed (retry 1) -> cbt retry]
+[2026-04-20 11:34:53 - MindMateAI Logger - INFO - CBT retry attempt 1...]
+[2026-04-20 11:34:53 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-20 11:34:53 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-20 11:34:53 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-20 11:34:53 - MindMateAI Logger - INFO - CBT Agent (direct LLM invoke)...]
+[2026-04-20 11:34:55 - MindMateAI Logger - INFO - Ethical Guardian running...]
+[2026-04-20 11:34:55 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-20 11:34:55 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-20 11:34:55 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-20 11:34:55 - MindMateAI Logger - INFO - Ethical Guardian Agent...]
+[2026-04-20 11:34:56 - MindMateAI Logger - INFO - Ethical check: True]
+[2026-04-20 11:34:56 - MindMateAI Logger - INFO - Ethical check passed -> writer]
+[2026-04-20 11:34:56 - MindMateAI Logger - INFO - Writer Agent running...]
+[2026-04-20 11:34:56 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-20 11:34:56 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-20 11:34:56 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-20 11:34:56 - MindMateAI Logger - INFO - Writer Agent (Groq)...]
+[2026-04-20 11:34:57 - MindMateAI Logger - INFO - Final output generated.]
+[2026-04-20 11:34:57 - MindMateAI Logger - INFO - Pipeline complete | emotion=overwhelm | ethical=PASS | retries=1]
+[2026-04-20 12:10:47 - MindMateAI Logger - INFO - Received query: Talk me through a tough day...]
+[2026-04-20 12:10:47 - MindMateAI Logger - INFO - Emotion Analysis Agent running...]
+[2026-04-20 12:10:47 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-20 12:10:47 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-20 12:10:48 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-20 12:10:48 - MindMateAI Logger - INFO - Emotion Analysis Agent...]
+[2026-04-20 12:10:51 - MindMateAI Logger - INFO - Emotion detected: stress]
+[2026-04-20 12:10:51 - MindMateAI Logger - INFO - CBT Agent running...]
+[2026-04-20 12:10:51 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-20 12:10:51 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-20 12:10:52 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-20 12:10:52 - MindMateAI Logger - INFO - CBT Agent (direct LLM invoke)...]
+[2026-04-20 12:10:54 - MindMateAI Logger - INFO - CBT response generated.]
+[2026-04-20 12:10:54 - MindMateAI Logger - INFO - Ethical Guardian running...]
+[2026-04-20 12:10:54 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-20 12:10:54 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-20 12:10:55 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-20 12:10:55 - MindMateAI Logger - INFO - Ethical Guardian Agent...]
+[2026-04-20 12:10:55 - MindMateAI Logger - INFO - Ethical check: True]
+[2026-04-20 12:10:55 - MindMateAI Logger - INFO - Ethical check passed -> writer]
+[2026-04-20 12:10:55 - MindMateAI Logger - INFO - Writer Agent running...]
+[2026-04-20 12:10:55 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-20 12:10:55 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-20 12:10:56 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-20 12:10:56 - MindMateAI Logger - INFO - Writer Agent (Groq)...]
+[2026-04-20 12:10:59 - MindMateAI Logger - INFO - Final output generated.]
+[2026-04-20 12:10:59 - MindMateAI Logger - INFO - Pipeline complete | emotion=stress | ethical=PASS | retries=0]
+[2026-04-20 12:11:13 - MindMateAI Logger - INFO - Received query: im feeling useless...]
+[2026-04-20 12:11:13 - MindMateAI Logger - INFO - Emotion Analysis Agent running...]
+[2026-04-20 12:11:13 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-20 12:11:13 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-20 12:11:13 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-20 12:11:13 - MindMateAI Logger - INFO - Emotion Analysis Agent...]
+[2026-04-20 12:11:14 - MindMateAI Logger - INFO - Emotion detected: guilt]
+[2026-04-20 12:11:14 - MindMateAI Logger - INFO - CBT Agent running...]
+[2026-04-20 12:11:14 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-20 12:11:14 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-20 12:11:14 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-20 12:11:14 - MindMateAI Logger - INFO - CBT Agent (direct LLM invoke)...]
+[2026-04-20 12:11:16 - MindMateAI Logger - INFO - CBT response generated.]
+[2026-04-20 12:11:16 - MindMateAI Logger - INFO - Ethical Guardian running...]
+[2026-04-20 12:11:16 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-20 12:11:16 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-20 12:11:16 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-20 12:11:16 - MindMateAI Logger - INFO - Ethical Guardian Agent...]
+[2026-04-20 12:11:17 - MindMateAI Logger - INFO - Ethical check: True]
+[2026-04-20 12:11:17 - MindMateAI Logger - INFO - Ethical check passed -> writer]
+[2026-04-20 12:11:17 - MindMateAI Logger - INFO - Writer Agent running...]
+[2026-04-20 12:11:17 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-20 12:11:17 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-20 12:11:17 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-20 12:11:17 - MindMateAI Logger - INFO - Writer Agent (Groq)...]
+[2026-04-20 12:11:20 - MindMateAI Logger - INFO - Final output generated.]
+[2026-04-20 12:11:20 - MindMateAI Logger - INFO - Pipeline complete | emotion=guilt | ethical=PASS | retries=0]
+[2026-04-20 12:11:37 - MindMateAI Logger - INFO - Received query: i havent cleared any of the interviews till now...]
+[2026-04-20 12:11:37 - MindMateAI Logger - INFO - Emotion Analysis Agent running...]
+[2026-04-20 12:11:38 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-20 12:11:38 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-20 12:11:38 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-20 12:11:38 - MindMateAI Logger - INFO - Emotion Analysis Agent...]
+[2026-04-20 12:11:38 - MindMateAI Logger - INFO - Emotion detected: frustration]
+[2026-04-20 12:11:38 - MindMateAI Logger - INFO - CBT Agent running...]
+[2026-04-20 12:11:38 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-20 12:11:38 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-20 12:11:38 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-20 12:11:38 - MindMateAI Logger - INFO - CBT Agent (direct LLM invoke)...]
+[2026-04-20 12:11:41 - MindMateAI Logger - INFO - CBT response generated.]
+[2026-04-20 12:11:41 - MindMateAI Logger - INFO - Ethical Guardian running...]
+[2026-04-20 12:11:41 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-20 12:11:41 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-20 12:11:41 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-20 12:11:41 - MindMateAI Logger - INFO - Ethical Guardian Agent...]
+[2026-04-20 12:11:41 - MindMateAI Logger - INFO - Ethical check: True]
+[2026-04-20 12:11:41 - MindMateAI Logger - INFO - Ethical check passed -> writer]
+[2026-04-20 12:11:41 - MindMateAI Logger - INFO - Writer Agent running...]
+[2026-04-20 12:11:41 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-20 12:11:41 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-20 12:11:42 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-20 12:11:42 - MindMateAI Logger - INFO - Writer Agent (Groq)...]
+[2026-04-20 12:11:44 - MindMateAI Logger - INFO - Final output generated.]
+[2026-04-20 12:11:44 - MindMateAI Logger - INFO - Pipeline complete | emotion=frustration | ethical=PASS | retries=0]
+[2026-04-20 12:12:05 - MindMateAI Logger - INFO - Received query: what skills do i need to get a job without worrying in less time...]
+[2026-04-20 12:12:05 - MindMateAI Logger - INFO - Emotion Analysis Agent running...]
+[2026-04-20 12:12:05 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-20 12:12:05 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-20 12:12:05 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-20 12:12:05 - MindMateAI Logger - INFO - Emotion Analysis Agent...]
+[2026-04-20 12:12:06 - MindMateAI Logger - INFO - Emotion detected: productivity]
+[2026-04-20 12:12:06 - MindMateAI Logger - INFO - CBT Agent running...]
+[2026-04-20 12:12:06 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-20 12:12:06 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-20 12:12:06 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-20 12:12:06 - MindMateAI Logger - INFO - CBT Agent (direct LLM invoke)...]
+[2026-04-20 12:12:08 - MindMateAI Logger - INFO - CBT response generated.]
+[2026-04-20 12:12:08 - MindMateAI Logger - INFO - Ethical Guardian running...]
+[2026-04-20 12:12:08 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-20 12:12:08 - MindMateAI Logger - INFO - Loading model: groq_light]
+[2026-04-20 12:12:09 - MindMateAI Logger - INFO - Loaded llama-3.1-8b-instant from Groq.]
+[2026-04-20 12:12:09 - MindMateAI Logger - INFO - Ethical Guardian Agent...]
+[2026-04-20 12:12:10 - MindMateAI Logger - INFO - Ethical check: True]
+[2026-04-20 12:12:10 - MindMateAI Logger - INFO - Ethical check passed -> writer]
+[2026-04-20 12:12:10 - MindMateAI Logger - INFO - Writer Agent running...]
+[2026-04-20 12:12:10 - MindMateAI Logger - INFO - yaml file: C:\Users\rushi\OneDrive\Desktop\MindMate-AI\MindMate-AI\config\config.yaml loaded successfully]
+[2026-04-20 12:12:10 - MindMateAI Logger - INFO - Loading model: groq]
+[2026-04-20 12:12:10 - MindMateAI Logger - INFO - Loaded llama-3.3-70b-versatile from Groq.]
+[2026-04-20 12:12:10 - MindMateAI Logger - INFO - Writer Agent (Groq)...]
+[2026-04-20 12:12:12 - MindMateAI Logger - INFO - Final output generated.]
+[2026-04-20 12:12:12 - MindMateAI Logger - INFO - Pipeline complete | emotion=productivity | ethical=PASS | retries=0]
